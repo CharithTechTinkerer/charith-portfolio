@@ -41,7 +41,7 @@ export const DESKTOP = {
 
   blocks: [
     { id: 'television-streaming', name: 'Television Streaming', x: 96, y: 96, w: 204,
-      left: ['Java 17', 'MongoDB', 'Oracle SQL', 'PL/SQL'], right: ['Spring Boot', 'REST APIs', 'JUnit', 'SonarQube'] },
+      left: ['Java 17', 'MongoDB', 'Oracle SQL', 'PL/SQL'], right: ['Spring Boot', 'REST APIs', 'SonarQube', 'Angular'] },
     { id: 'onecrm', name: 'OneCRM', x: 336, y: 96, w: 172,
       left: ['Java', 'Spring', 'Oracle'], right: ['TypeScript', 'REST APIs', 'Angular'] },
     { id: 'ifs-erp', name: 'IFS ERP', x: 548, y: 96, w: 160,
@@ -56,13 +56,13 @@ export const DESKTOP = {
       left: ['API Gateway', 'Lambda', 'SQS', 'SES', 'DynamoDB', 'Java 21'],
       right: ['S3', 'CloudFront', 'Spring Boot', 'React', 'Docker', 'Playwright'] },
     { id: 'hubbed', name: 'HUBBED', x: 1236, y: 124, w: 192,
-      left: ['Java', 'AWS Lambda', 'Step Functions', 'API Gateway', 'Spring Boot'], right: ['RDS', 'EC2', 'ECS', 'WebSocket'] },
+      left: ['Java', 'AWS Lambda', 'Step Functions', 'API Gateway', 'Angular'], right: ['RDS', 'EC2', 'ECS', 'WebSocket', 'Spring Boot'] },
     { id: 'number-pool', name: 'Number Pool', x: 96, y: 654, w: 172,
       left: ['MongoDB', 'Spring Boot', 'Java'], right: ['DynamoDB', 'REST APIs'] },
     { id: 'dtv679', name: 'DTV679', x: 316, y: 654, w: 172,
       left: ['Angular', 'Spring Boot', 'Java'], right: ['REST APIs', 'SMS Gateway'] },
     { id: 'customer-blocklist', name: 'Customer Blocklist', x: 528, y: 670, w: 170,
-      left: ['Spring Boot', 'Java'], right: ['REST APIs'] },
+      left: ['Angular', 'Java'], right: ['REST APIs', 'Spring Boot'] },
     { id: 'document-tracking', name: 'Document Tracking', x: 764, y: 692, w: 180,
       left: ['Spring Boot', 'Java'], right: ['REST APIs', 'PostgreSQL'] },
   ],
@@ -74,8 +74,15 @@ export const DESKTOP = {
       labels: [[740, 134]] },
 
     { id: 'angular', name: 'Angular', width: 1.6,
-      paths: [['onecrm/Angular', 'x520', 'y228', 'x48', 'y610', 'x300', 'dtv679/Angular']],
-      labels: [[424, 228], [48, 372], [176, 610]] },
+      paths: [
+        // From HUBBED behind the portrait, across the board just under the Oracle rail, down the left
+        // edge and along the bottom rows to Customer Blocklist. The other three tap into it.
+        ['hubbed/Angular', 'x48', 'y610', 'x512', 'customer-blocklist/Angular'],
+        ['onecrm/Angular', 'x520', 'y226'],
+        ['television-streaming/Angular', 'x310', 'y226'],
+        ['@300,610', 'dtv679/Angular'],
+      ],
+      labels: [[424, 226], [48, 372], [176, 610], [1110, 226]] },
 
     { id: 'mongodb', name: 'MongoDB', width: 1.6,
       paths: [['television-streaming/MongoDB', 'x36', 'number-pool/MongoDB']],
@@ -181,17 +188,17 @@ export const PHONE = {
       left: ['PL/SQL', 'IFS Connect'], right: ['.NET', 'Azure', 'Java'] },
     { id: 'data-retention', name: 'Data Retention and Archiving', title: ['Data Retention', 'and Archiving'], x: 30, y: 178, w: 154, bare: ['Spring Boot'],
       left: ['PL/SQL', 'Spring Boot', 'AWS'], right: ['Java', 'Aurora'] },
-    { id: 'hubbed', name: 'HUBBED', x: 30, y: 257.5, w: 154, bare: ['Spring Boot'],
-      left: ['AWS Lambda', 'Step Functions', 'API Gateway', 'Spring Boot'], right: ['Java', 'RDS', 'EC2', 'ECS', 'WebSocket'] },
+    { id: 'hubbed', name: 'HUBBED', x: 30, y: 257.5, w: 154, bare: ['Spring Boot', 'WebSocket', 'RDS', 'EC2', 'ECS'],
+      left: ['AWS Lambda', 'Step Functions', 'API Gateway', 'Spring Boot', 'WebSocket'], right: ['Java', 'RDS', 'EC2', 'ECS', 'Angular'] },
     { id: 'customer-blocklist', name: 'Customer Blocklist', x: 30, y: 349.5, w: 154, bare: ['Spring Boot', 'REST APIs'],
-      left: ['Spring Boot', 'REST APIs'], right: ['Java'] },
+      left: ['Spring Boot', 'REST APIs'], right: ['Java', 'Angular'] },
 
     { id: 'television-streaming', name: 'Television Streaming', x: 212, y: 54, w: 154, bare: ['SonarQube'],
-      left: ['Java 17', 'Spring Boot', 'REST APIs', 'JUnit'], right: ['Oracle SQL', 'PL/SQL', 'MongoDB', 'SonarQube'] },
-    { id: 'onecrm', name: 'OneCRM', x: 212, y: 134, w: 154, bare: ['Spring'],
-      left: ['Java', 'TypeScript', 'REST APIs'], right: ['Oracle', 'Spring', 'Angular'] },
-    { id: 'dtv679', name: 'DTV679', x: 212, y: 202, w: 154, bare: ['SMS Gateway'],
-      left: ['Java', 'Spring Boot', 'REST APIs'], right: ['SMS Gateway', null, 'Angular'] },
+      left: ['Java 17', 'Spring Boot', 'REST APIs', 'Angular'], right: ['Oracle SQL', 'PL/SQL', 'MongoDB', 'SonarQube'] },
+    { id: 'onecrm', name: 'OneCRM', x: 212, y: 134, w: 154, bare: ['Spring', 'TypeScript'],
+      left: ['Java', 'TypeScript', 'Angular'], right: ['Oracle', 'Spring', 'REST APIs'] },
+    { id: 'dtv679', name: 'DTV679', x: 212, y: 202, w: 154, bare: ['Spring Boot'],
+      left: ['Java', 'Spring Boot', 'Angular'], right: ['SMS Gateway', 'REST APIs'] },
     { id: 'document-tracking', name: 'Document Tracking', x: 212, y: 270, w: 154,
       left: ['Java', 'Spring Boot'], right: ['REST APIs', 'PostgreSQL'] },
     { id: 'number-pool', name: 'Number Pool', x: 212, y: 326, w: 154, bare: ['Spring Boot'],
@@ -209,8 +216,15 @@ export const PHONE = {
       labels: [[191, 123]] },
 
     { id: 'angular', name: 'Angular', width: 1.4,
-      paths: [['onecrm/Angular', 'x374', 'dtv679/Angular']],
-      labels: [[374, 221]] },
+      paths: [
+        // Down between the two columns: the right column taps in from its left edge, then the rail
+        // steps across the Java spine and the left column taps in from its right edge.
+        ['television-streaming/Angular', 'x205', 'y271', 'x191', 'customer-blocklist/Angular'],
+        ['onecrm/Angular', 'x205'],
+        ['dtv679/Angular', 'x205'],
+        ['hubbed/Angular', 'x191'],
+      ],
+      labels: [[191, 312]] },
 
     { id: 'mongodb', name: 'MongoDB', width: 1.4,
       paths: [['television-streaming/MongoDB', 'x382', 'number-pool/MongoDB']],

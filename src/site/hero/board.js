@@ -3,7 +3,7 @@
 
 import { FINGERS } from './board-data.js';
 
-const MONO = '"IBM Plex Mono", ui-monospace, Menlo, Consolas, monospace';
+const MONO = '"Geist Mono", ui-monospace, Menlo, Consolas, monospace';
 // How wide one letter of the board's typeface is, as a share of its size.
 const ADVANCE = 0.6;
 const key = (x, y) => `${Math.round(x * 2)}:${Math.round(y * 2)}`;

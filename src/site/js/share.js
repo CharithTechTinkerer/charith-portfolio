@@ -21,7 +21,7 @@ export function initShare(light) {
     }
     for (const b of buttons) b.setAttribute('aria-pressed', String(b.dataset.tech === tech));
     const label = buttons.find((b) => b.dataset.tech === tech).textContent.trim();
-    say.textContent = on.length === rows.length ? `${label}: all ${rows.length} projects.` : `${label}: ${on.map(name).join(', ')}.`;
+    say.textContent = on.length === rows.length ? `${label}: all of these projects.` : `${label}: ${on.map(name).join(', ')}.`;
     light(on.map((row) => row.dataset.project));
   }
 

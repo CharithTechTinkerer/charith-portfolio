@@ -1,13 +1,15 @@
 // Text arrives as it is reached, and the PearlyQ fan opens as it scrolls into view.
 // Uses GSAP when the CDN delivered it; without it everything is simply shown.
 
-const SOFT = '.kicker, .lead, .facts > div, .stack, .visit, .race, .lines li, .fan, .burst__numbers, .years, .label, .career li, .creds li, .about__photo, .reach li, .form';
+const SOFT = '.kicker, .sub, .lead, .facts > div, .stack, .visit, .race, .lines > li, .fan, .burst__numbers, .years, .label, .does li, .skills__head p, .gauges li, .career li, .creds li, .about__photo, .reach li, .form';
 
 export function initReveals({ still, burst }) {
   const { gsap, ScrollTrigger, SplitText } = window;
   const main = document.querySelector('main');
   // The home screen animates itself; everything after it is handled here.
-  const soft = [...main.querySelectorAll(SOFT)].filter((el) => !el.closest('.stage'));
+  // A piece inside another piece arrives with it, not a second time on its own.
+  const found = new Set([...main.querySelectorAll(SOFT)].filter((el) => !el.closest('.stage')));
+  const soft = [...found].filter((el) => { for (let p = el.parentElement; p; p = p.parentElement) if (found.has(p)) return false; return true; });
   const titles = [...main.querySelectorAll('.title')];
 
   if (still || !gsap || !ScrollTrigger) {

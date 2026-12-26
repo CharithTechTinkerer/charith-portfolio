@@ -1,10 +1,10 @@
-// A small model of the stock hold: two buyers send a request for the same last piece.
-// Whichever arrives first holds it; the other is turned back. The visitor sends them.
+// A small model of the transactional stock hold: two checkout requests for the last unit in stock.
+// Whichever arrives first takes the hold; the other is rejected. The visitor sends them.
 
 const NS = 'http://www.w3.org/2000/svg';
-const TRAVEL = 950;   // ms for a request to reach the piece
-const HOLD = 2800;    // ms the piece stays held before the model resets
-const LABEL = { a: 'Buyer A', b: 'Buyer B' };
+const TRAVEL = 950;   // ms for a request to reach the unit
+const HOLD = 2800;    // ms the hold lasts before the model resets
+const LABEL = { a: 'Checkout A', b: 'Checkout B' };
 
 export function initRace({ still }) {
   const race = document.querySelector('[data-race]');
@@ -13,7 +13,7 @@ export function initRace({ still }) {
   const svg = race.querySelector('.race__lines');
   const goal = race.querySelector('[data-race-goal]');
   const status = race.querySelector('.race__status');
-  const buyers = { a: race.querySelector('[data-race-in="a"]'), b: race.querySelector('[data-race-in="b"]') };
+  const senders = { a: race.querySelector('[data-race-in="a"]'), b: race.querySelector('[data-race-in="b"]') };
 
   const paths = {};
   const flying = { a: false, b: false };
@@ -21,7 +21,7 @@ export function initRace({ still }) {
   let releaseTimer = 0;
   let inView = false;
 
-  // The two fibres, drawn from each buyer to the piece. Measured, so they follow any layout.
+  // The two fibres, drawn from each checkout to the unit. Measured, so they follow any layout.
   function draw() {
     const box = board.getBoundingClientRect();
     const g = goal.getBoundingClientRect();
@@ -29,7 +29,7 @@ export function initRace({ still }) {
     svg.setAttribute('viewBox', `0 0 ${box.width} ${box.height}`);
     svg.replaceChildren();
     for (const side of ['a', 'b']) {
-      const r = buyers[side].getBoundingClientRect();
+      const r = senders[side].getBoundingClientRect();
       const start = [r.right - box.left, r.top + r.height / 2 - box.top];
       const mid = (start[0] + end[0]) / 2;
       const d = `M${start[0]},${start[1]} C${mid},${start[1]} ${mid},${end[1]} ${end[0]},${end[1]}`;
@@ -71,7 +71,7 @@ export function initRace({ still }) {
       const p = path.getPointAtLength(at);
       head.setAttribute('cx', p.x);
       head.setAttribute('cy', p.y);
-      // The tail lies behind the head: towards the buyer on the way out, towards the piece on the way back.
+      // The tail lies behind the head: towards the checkout on the way out, towards the unit on the way back.
       const back = t >= from ? Math.max(0, at - tail) : at;
       const shown = t >= from ? at - back : Math.min(tail, length - at);
       body.setAttribute('stroke-dasharray', `${shown} ${length + tail}`);
@@ -102,7 +102,7 @@ export function initRace({ still }) {
     holder = null;
     delete goal.dataset.state;
     delete status.dataset.state;
-    status.textContent = 'Released. Send them again.';
+    status.textContent = 'Hold released. Send both again.';
   }
 
   async function send(side) {
@@ -111,18 +111,18 @@ export function initRace({ still }) {
     const { dot, place, colour } = pulse(side);
     await run(place, 0, 1, TRAVEL);
     if (holder === null) {
-      // First to arrive: the piece is held for this buyer.
+      // First to arrive: this request takes the hold.
       holder = side;
       goal.dataset.state = 'held';
       status.dataset.state = 'held';
-      status.textContent = `Held for ${LABEL[side]}.`;
+      status.textContent = `Hold granted to ${LABEL[side]}.`;
       colour('#6FE3A5', 'rgba(111,227,165,.95)');
       clearTimeout(releaseTimer);
       releaseTimer = setTimeout(release, HOLD);
       setTimeout(() => dot.remove(), 500);
     } else {
-      // The piece is already held: this request is turned back the way it came.
-      status.textContent = holder === side ? `${LABEL[side]} already holds it.` : `Held for ${LABEL[holder]}. ${LABEL[side]} is turned back.`;
+      // The unit is already held: this request is rejected and goes back the way it came.
+      status.textContent = holder === side ? `${LABEL[side]} already holds the unit.` : `Hold granted to ${LABEL[holder]}. ${LABEL[side]} rejected: out of stock.`;
       colour('#FF6A5C', 'rgba(255,106,92,.95)');
       await run(place, 1, 0, TRAVEL * 0.9);
       dot.remove();
@@ -130,9 +130,9 @@ export function initRace({ still }) {
     flying[side] = false;
   }
 
-  for (const side of ['a', 'b']) buyers[side].addEventListener('click', () => send(side));
+  for (const side of ['a', 'b']) senders[side].addEventListener('click', () => send(side));
 
-  // A and L send the two buyers from the keyboard, so both can be pressed at once.
+  // A and L send the two requests from the keyboard, so both can be pressed at once.
   addEventListener('keydown', (e) => {
     if (!inView || e.repeat || e.metaKey || e.ctrlKey || e.altKey) return;
     if (e.target.closest && e.target.closest('input, textarea, select')) return;

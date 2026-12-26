@@ -200,12 +200,10 @@
   margin: 0 0 0 -.045em;
   width: max-content;
   font-family: var(--sans);
-  font-size: calc(100 * var(--t));
-  font-weight: 680;
-  font-stretch: 123%;
-  font-variation-settings: "wdth" 123;
-  line-height: .93;
-  letter-spacing: -.028em;
+  font-size: calc(118 * var(--t));
+  font-weight: 700;
+  line-height: .92;
+  letter-spacing: -.042em;
   color: var(--ink);
   font-kerning: normal;
   text-shadow: 0 0 calc(7 * var(--u)) rgb(4 4 5 / .95), 0 0 calc(22 * var(--u)) rgb(4 4 5 / .8);
@@ -213,15 +211,24 @@
 .stage .name span { display: block; }
 
 .stage .lede {
-  margin: calc(30 * var(--t)) 0 0;
-  max-width: calc(480 * var(--t));
+  margin: calc(28 * var(--t)) 0 0;
+  max-width: calc(520 * var(--t));
   font-size: max(15px, calc(21 * var(--t)));
   font-weight: 400;
-  font-stretch: 102%;
   line-height: 1.42;
   letter-spacing: -.004em;
-  color: var(--text);
+  color: var(--ink);
   text-wrap: balance;
+}
+
+/* The rest of the statement: smaller and quieter, so the first sentence still reads at a glance. */
+.stage .lede--more {
+  margin-top: calc(14 * var(--t));
+  font-size: max(13px, calc(15.5 * var(--t)));
+  line-height: 1.58;
+  letter-spacing: 0;
+  color: var(--text);
+  text-wrap: pretty;
 }
 
 /* The caption sits just above the connector, clear of it and of the rail that runs into it. */
@@ -229,7 +236,7 @@
   position: absolute;
   z-index: 3;
   left: var(--pad);
-  bottom: clamp(48px, calc(56 * var(--u)), 62px);
+  bottom: clamp(3rem, calc(56 * var(--u)), 3.875rem);
   margin: 0;
   font-family: var(--mono);
   font-size: max(10.5px, calc(12 * var(--u)));
@@ -259,7 +266,7 @@
 .stage .projects a:focus-visible {
   z-index: 5;
   left: var(--pad);
-  bottom: calc(clamp(48px, calc(56 * var(--u)), 62px) + 36px);
+  bottom: calc(clamp(3rem, calc(56 * var(--u)), 3.875rem) + 2.25rem);
   width: auto;
   height: auto;
   clip-path: none;
@@ -290,22 +297,27 @@
 
   .stage .intro {
     left: calc(var(--ox) + 24 * var(--u));
-    top: calc(var(--oy) + 92 * var(--u));
+    top: calc(var(--oy) + 84 * var(--u));
     transform: none;
   }
   .stage .role {
     margin-bottom: calc(16 * var(--u));
-    font-size: calc(11 * var(--u));
+    font-size: max(10.5px, calc(11 * var(--u)));
   }
   .stage .name {
-    font-size: calc(54 * var(--u));
-    line-height: .95;
+    font-size: calc(60 * var(--u));
+    line-height: .93;
   }
   .stage .lede {
-    margin-top: calc(20 * var(--u));
-    max-width: calc(330 * var(--u));
-    font-size: calc(17 * var(--u));
-    line-height: 1.4;
+    margin-top: calc(14 * var(--u));
+    max-width: calc(342 * var(--u));
+    font-size: calc(16.5 * var(--u));
+    line-height: 1.38;
+  }
+  .stage .lede--more {
+    margin-top: calc(8 * var(--u));
+    font-size: calc(13 * var(--u));
+    line-height: 1.44;
   }
 
   /* Here blocks lie under the name itself, so the words throw a deeper shadow onto the board. */
@@ -321,8 +333,8 @@
   .stage .caption {
     left: calc(var(--ox) + 24 * var(--u));
     bottom: calc(30px + 22 * var(--u));
-    max-width: calc(236 * var(--u));
-    font-size: calc(10.5 * var(--u));
+    max-width: max(226px, calc(236 * var(--u)));
+    font-size: max(10.5px, calc(10.5 * var(--u)));
     letter-spacing: .01em;
   }
 

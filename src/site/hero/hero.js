@@ -1073,8 +1073,8 @@ export function initHero(stage) {
   async function start() {
     // The lettering on the board needs its typeface before the board is painted; the page text does not wait.
     const fonts = Promise.all([
-      document.fonts.load('500 12px "IBM Plex Mono"'),
-      document.fonts.load('680 100px "Archivo"'),
+      document.fonts.load('500 12px "Geist Mono"'),
+      document.fonts.load('700 100px "Geist"'),
     ]).catch(() => {});
     const waited = await Promise.race([fonts.then(() => true), new Promise((done) => setTimeout(done, 2500, false))]);
     const box = stage.getBoundingClientRect();
