@@ -1,0 +1,75 @@
+// Text arrives as it is reached, and the PearlyQ fan opens as it scrolls into view.
+// Uses GSAP when the CDN delivered it; without it everything is simply shown.
+
+const SOFT = '.kicker, .lead, .facts > div, .stack, .visit, .race, .lines li, .fan, .burst__numbers, .years, .label, .career li, .creds li, .about__photo, .reach li, .form';
+
+export function initReveals({ still, burst }) {
+  const { gsap, ScrollTrigger, SplitText } = window;
+  const main = document.querySelector('main');
+  // The home screen animates itself; everything after it is handled here.
+  const soft = [...main.querySelectorAll(SOFT)].filter((el) => !el.closest('.stage'));
+  const titles = [...main.querySelectorAll('.title')];
+
+  if (still || !gsap || !ScrollTrigger) {
+    burst(1);
+    return { refresh() {} };
+  }
+
+  gsap.registerPlugin(ScrollTrigger);
+  if (SplitText) gsap.registerPlugin(SplitText);
+
+  // Quiet pieces fade up a short way, each once.
+  for (const el of soft) el.classList.add('reveal');
+  ScrollTrigger.batch(soft, {
+    start: 'top 92%',
+    once: true,
+    // Only what is on screen arrives in sequence. Anything jumped past (a menu link, a reload half-way
+    // down the page) is shown at once, so nothing is ever waiting to appear.
+    onEnter: (batch) => {
+      let seen = 0;
+      for (const el of batch) {
+        const box = el.getBoundingClientRect();
+        const onScreen = box.bottom > 0 && box.top < innerHeight;
+        if (onScreen) setTimeout(() => el.classList.add('is-in'), Math.min(seen++, 5) * 70);
+        else el.classList.add('is-in');
+      }
+    },
+  });
+
+  // The last few pieces can sit below the trigger line when the page cannot scroll any further.
+  ScrollTrigger.create({ start: 'max-=4', onEnter: () => soft.forEach((el) => el.classList.add('is-in')) });
+
+  // Titles rise line by line from behind a mask.
+  if (SplitText) {
+    for (const title of titles) {
+      SplitText.create(title, {
+        type: 'lines',
+        mask: 'lines',
+        autoSplit: true,
+        onSplit: (split) => gsap.from(split.lines, {
+          yPercent: 108,
+          duration: 0.95,
+          ease: 'power3.out',
+          stagger: 0.09,
+          scrollTrigger: { trigger: title, start: 'top 88%', once: true },
+        }),
+      });
+    }
+  }
+
+  // The fan follows the scroll: closed as it enters, fully open by the time it is centred.
+  const field = document.querySelector('.burst');
+  if (field) {
+    burst(0);
+    ScrollTrigger.create({
+      trigger: field,
+      start: 'top 82%',
+      end: 'center 52%',
+      scrub: 0.7,
+      onUpdate: (self) => burst(self.progress),
+      onLeave: () => burst(1),
+    });
+  }
+
+  return { refresh: () => ScrollTrigger.refresh() };
+}

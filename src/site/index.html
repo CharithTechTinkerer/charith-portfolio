@@ -1,0 +1,427 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Charith Banneheka · Associate Technical Lead</title>
+<meta name="description" content="Charith Banneheka, Associate Technical Lead. I design and build full-stack systems for telecom, ERP, logistics and online retail.">
+<meta name="theme-color" content="#07080A">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2307080A'/%3E%3Ccircle cx='16' cy='16' r='9' fill='none' stroke='%23D9B45B' stroke-width='2'/%3E%3Ccircle cx='16' cy='16' r='3' fill='%23FF5B2E'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="preload" as="font" type="font/woff2" crossorigin href="https://cdn.jsdelivr.net/npm/@fontsource-variable/archivo@6.0.0/files/archivo-latin-wdth-normal.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-mono@6.0.0/files/ibm-plex-mono-latin-400-normal.woff2">
+<link rel="preload" as="image" href="../photos/hero.webp">
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="hero/hero.css">
+<script>
+  // Marks that scripts run, and keeps a list of errors for checks.
+  document.documentElement.classList.add('js');
+  window.__errors = [];
+  addEventListener('error', function (e) { window.__errors.push(String(e.message || e.error || e)); });
+  addEventListener('unhandledrejection', function (e) { window.__errors.push(String((e.reason && e.reason.message) || e.reason)); });
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/gsap.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/ScrollTrigger.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/SplitText.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4.4.1/dist/email.min.js"></script>
+<script type="module" src="js/main.js"></script>
+</head>
+<body>
+<a class="skip" href="#pearlyq">Skip to the work</a>
+
+<!-- Always there: jumps to any project, the CV and contact. -->
+<header class="bar">
+  <a class="bar__name" href="#top">Charith Banneheka</a>
+  <nav class="bar__links" aria-label="Primary">
+    <a href="#pearlyq">Work</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+    <a class="pill" href="https://drive.google.com/uc?export=download&amp;id=1gDHnAzLh0YzqIVzo3xXnA96MqUlDy_Vd">CV</a>
+    <button class="bar__menu" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+  </nav>
+</header>
+
+<nav class="menu" id="menu" aria-label="All sections" hidden>
+  <div class="menu__sheet">
+    <button class="menu__close" type="button">Close</button>
+    <p class="menu__head">Projects</p>
+    <ul class="menu__projects">
+      <li><a href="#pearlyq">PearlyQ <span>Online retail</span></a></li>
+      <li><a href="#television-streaming">Television Streaming Platform <span>Tecciance</span></a></li>
+      <li><a href="#onecrm">OneCRM Customer-Care Views <span>Tecciance</span></a></li>
+      <li><a href="#ifs-erp">IFS ERP <span>IFS</span></a></li>
+      <li><a href="#file-storage-migration">File Storage Migration Tool <span>IFS</span></a></li>
+      <li><a href="#hubbed">HUBBED <span>Digiratina</span></a></li>
+      <li><a href="#data-retention">Data Retention and Archiving <span>Digiratina</span></a></li>
+      <li><a href="#research">MSc research <span>SLIIT</span></a></li>
+      <li><a href="#customer-blocklist">Customer Blocklist <span>Digiratina</span></a></li>
+      <li><a href="#dtv679">DTV679 <span>Digiratina</span></a></li>
+      <li><a href="#number-pool">Number Pool Management <span>Digiratina</span></a></li>
+      <li><a href="#document-tracking">Document Tracking <span>Digiratina</span></a></li>
+    </ul>
+    <p class="menu__head">More</p>
+    <ul class="menu__more">
+      <li><a href="#top">Home</a></li>
+      <li><a href="#stack">What the projects share</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="https://drive.google.com/uc?export=download&amp;id=1gDHnAzLh0YzqIVzo3xXnA96MqUlDy_Vd">Download CV</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- The strands of light that run through the whole page. Decoration only: every fact is in the text. -->
+<canvas class="strands" id="strands" aria-hidden="true"></canvas>
+
+<main>
+
+<!-- ============ Home ============ -->
+<section class="stage" id="top" aria-labelledby="name">
+  <canvas class="layer layer--emboss" aria-hidden="true"></canvas>
+  <canvas class="layer layer--lens" aria-hidden="true"></canvas>
+
+  <figure class="figure">
+    <img class="figure__photo" src="../photos/hero.webp" width="695" height="1440" alt="Charith Banneheka standing in a grey check suit and a navy tie with roses, looking at the camera" decoding="async">
+    <canvas class="figure__lit" aria-hidden="true"></canvas>
+  </figure>
+
+  <div class="intro">
+    <p class="role">Associate Technical Lead</p>
+    <h1 class="name" id="name">Charith <span>Banneheka</span></h1>
+    <p class="lede">I design and build full-stack systems for telecom, ERP, logistics and online retail.</p>
+  </div>
+
+  <p class="caption">Move the lens. I build the surface, and what runs under it.</p>
+
+  <!-- Where the board ends and the strands begin. The board draws its gold connector exactly here. -->
+  <i class="connector" data-rope-start aria-hidden="true"></i>
+  <a class="follow" href="#pearlyq">Follow the light <span aria-hidden="true">↓</span></a>
+
+  <nav class="projects" aria-label="Projects on the board">
+    <ul>
+      <li><a href="#pearlyq" data-block="pearlyq">PearlyQ</a></li>
+      <li><a href="#television-streaming" data-block="television-streaming">Television Streaming</a></li>
+      <li><a href="#onecrm" data-block="onecrm">OneCRM</a></li>
+      <li><a href="#ifs-erp" data-block="ifs-erp">IFS ERP</a></li>
+      <li><a href="#file-storage-migration" data-block="file-storage-migration">File Storage Migration</a></li>
+      <li><a href="#hubbed" data-block="hubbed">HUBBED</a></li>
+      <li><a href="#data-retention" data-block="data-retention">Data Retention and Archiving</a></li>
+      <li><a href="#customer-blocklist" data-block="customer-blocklist">Customer Blocklist</a></li>
+      <li><a href="#dtv679" data-block="dtv679">DTV679</a></li>
+      <li><a href="#number-pool" data-block="number-pool">Number Pool</a></li>
+      <li><a href="#document-tracking" data-block="document-tracking">Document Tracking</a></li>
+    </ul>
+  </nav>
+</section>
+
+<!-- ============ Work ============ -->
+<div class="work" id="work">
+
+<section class="project project--lead" id="pearlyq" aria-labelledby="pearlyq-title">
+  <header class="project__head">
+    <p class="kicker">Online retail <span>Solution Architect and sole Full-Stack Developer</span></p>
+    <h2 class="title title--xl" id="pearlyq-title">PearlyQ</h2>
+    <p class="lead">The online store and the back office of a handmade luxury bag brand, live at <a href="https://pearlyqdesigns.com" rel="noopener">pearlyqdesigns.com</a>.</p>
+  </header>
+
+  <dl class="facts">
+    <div><dt>Problem</dt><dd>One system had to run the whole business: catalogue, stock per colour, card and buy-now-pay-later payments, vendor consignments, stall sales and profit reports. And the same last piece must never be sold to two customers.</dd></div>
+    <div><dt>Role</dt><dd>Solution architect and the only developer: I designed and built all of it, front to back. Three Spring Boot services and two React apps.</dd></div>
+    <div><dt>Result</dt><dd>Live at pearlyqdesigns.com. Transactional stock holds stop two customers buying the same last piece, and failed emails are retried through SQS.</dd></div>
+  </dl>
+
+  <!-- One strand goes in, 214 fibres come out: one per API endpoint, carrying 1,205 pulses, one per test. -->
+  <figure class="burst" aria-labelledby="burst-caption">
+    <div class="burst__field" data-burst="pearlyq" aria-hidden="true"></div>
+    <figcaption class="burst__numbers" id="burst-caption">
+      <p><strong>214</strong> <span>API endpoints</span></p>
+      <p><strong>1,205</strong> <span>end-to-end tests</span></p>
+      <p class="burst__note">Every endpoint is covered. Here each one is a fibre, and each test a pulse of light.</p>
+    </figcaption>
+  </figure>
+
+  <!-- A small model of the stock hold: two requests for one piece, and only one can have it. -->
+  <div class="race" data-race>
+    <div class="race__text">
+      <h3 class="race__title">Two buyers, one last piece.</h3>
+      <p>Send both. The stock hold gives the piece to the request that arrives first and turns the other back.</p>
+      <p class="race__status" role="status" aria-live="polite">Nobody has reached for it yet.</p>
+    </div>
+    <div class="race__board">
+      <button class="race__buyer" type="button" data-race-in="a">Buyer A <kbd>A</kbd></button>
+      <button class="race__buyer" type="button" data-race-in="b">Buyer B <kbd>L</kbd></button>
+      <svg class="race__lines" aria-hidden="true"></svg>
+      <span class="race__piece" data-race-goal>The last piece</span>
+    </div>
+  </div>
+
+  <ul class="stack" aria-label="PearlyQ technology">
+    <li>Java 21</li><li>Spring Boot</li><li>React</li><li>DynamoDB</li><li>API Gateway</li><li>SQS</li><li>SES</li><li>S3</li><li>CloudFront</li><li>Lambda</li><li>Docker</li><li>Playwright</li>
+  </ul>
+  <p class="visit"><a href="https://pearlyqdesigns.com" rel="noopener">Visit pearlyqdesigns.com <span aria-hidden="true">↗</span></a></p>
+</section>
+
+<section class="project" id="television-streaming" aria-labelledby="tv-title">
+  <header class="project__head">
+    <p class="kicker">Tecciance <span>Associate Technical Lead</span></p>
+    <h2 class="title" id="tv-title">Television Streaming Platform</h2>
+    <i class="strand-rule" data-strand="television-streaming" aria-hidden="true"></i>
+    <p class="lead">Subscriptions, payments and provisioning behind a leading telco's Smart TV and VIU streaming apps.</p>
+  </header>
+  <dl class="facts">
+    <div><dt>Problem</dt><dd>The apps needed card payments for customers on other networks and abroad, subscriptions that renew and disconnect by themselves, and account deletion that cleans up across services.</dd></div>
+    <div><dt>Role</dt><dd>I lead the backend and integration work on the common API microservices, from requirement analysis and solution design to releases and production support.</dd></div>
+    <div><dt>Result</dt><dd>Delivered card payments through a payment gateway, saved-card management, automatic renewals and disconnections, TVOD rentals, transaction history, and account deletion with an asynchronous clean-up. SonarQube quality-gate issues resolved.</dd></div>
+  </dl>
+  <ul class="stack" aria-label="Television Streaming Platform technology">
+    <li>Java 17</li><li>Spring Boot</li><li>Microservices</li><li>Oracle SQL / PL/SQL</li><li>MongoDB</li><li>REST APIs</li><li>JUnit / Mockito</li><li>SonarQube</li><li>GitLab</li><li>Postman</li>
+  </ul>
+
+  <article class="project__with" id="onecrm" aria-labelledby="onecrm-title">
+    <p class="kicker">With it <span>the screens the telco's agents use</span></p>
+    <h3 class="title title--sub" id="onecrm-title">OneCRM Customer-Care Views</h3>
+    <i class="strand-rule" data-strand="onecrm" aria-hidden="true"></i>
+    <dl class="facts facts--two">
+      <div><dt>Problem</dt><dd>Customer-care agents had to see and act on a customer's streaming account from the CRM hotline and dashboard.</dd></div>
+      <div><dt>Role and result</dt><dd>Built and extended the mobile and Smart TV streaming views: subscriptions, transaction history, unsubscriptions and TVOD rentals with payment details, agent-initiated unsubscription, and device-type and status indicators.</dd></div>
+    </dl>
+    <ul class="stack" aria-label="OneCRM technology">
+      <li>Angular</li><li>TypeScript</li><li>Java</li><li>Spring</li><li>Oracle</li><li>REST APIs</li>
+    </ul>
+  </article>
+</section>
+
+<section class="project" id="ifs-erp" aria-labelledby="ifs-title">
+  <header class="project__head">
+    <p class="kicker">IFS <span>Senior Software Engineer</span></p>
+    <h2 class="title" id="ifs-title">IFS ERP</h2>
+    <i class="strand-rule" data-strand="ifs-erp" aria-hidden="true"></i>
+    <p class="lead">Product development on an ERP suite used around the world.</p>
+  </header>
+  <dl class="facts">
+    <div><dt>Problem</dt><dd>A global ERP product has to keep gaining features while staying stable, fast and usable.</dd></div>
+    <div><dt>Role</dt><dd>Backend engineering and PL/SQL development, with Java and .NET components, working with architects, QA and product management.</dd></div>
+    <div><dt>Result</dt><dd>New functionality, cloud-enabled solutions and tooling improvements that support the product's stability, performance and usability.</dd></div>
+  </dl>
+  <ul class="stack" aria-label="IFS ERP technology">
+    <li>PL/SQL</li><li>Java</li><li>.NET</li><li>PL/SQL Developer</li><li>Azure</li><li>IFS Developer Studio</li><li>APF</li><li>IFS Connect</li>
+  </ul>
+
+  <article class="project__with" id="file-storage-migration" aria-labelledby="fsm-title">
+    <p class="kicker">With it <span>moving customers between clouds</span></p>
+    <h3 class="title title--sub" id="fsm-title">File Storage Migration Tool</h3>
+    <i class="strand-rule" data-strand="file-storage-migration" aria-hidden="true"></i>
+    <dl class="facts facts--two">
+      <div><dt>Problem</dt><dd>IFS customers moving from one cloud track to another have to take their stored files with them.</dd></div>
+      <div><dt>Role and result</dt><dd>Developed new features for the tool that migrates their data during the move: images, audio files and documents.</dd></div>
+    </dl>
+    <ul class="stack" aria-label="File Storage Migration Tool technology">
+      <li>Java</li><li>PL/SQL</li><li>Azure</li><li>Bitbucket</li><li>JIRA</li><li>Confluence</li>
+    </ul>
+  </article>
+</section>
+
+<section class="project" id="hubbed" aria-labelledby="hubbed-title">
+  <header class="project__head">
+    <p class="kicker">Digiratina <span>Logistics platform</span></p>
+    <h2 class="title" id="hubbed-title">HUBBED</h2>
+    <i class="strand-rule" data-strand="hubbed" aria-hidden="true"></i>
+    <p class="lead">Click and collect, and returns, through parcel pick-up locations that are open day and night.</p>
+  </header>
+  <dl class="facts">
+    <div><dt>Problem</dt><dd>Retailers and logistics companies wanted to offer click and collect and returns through 24/7 retail parcel pick-up locations.</dd></div>
+    <div><dt>Role</dt><dd>Developed the platform's APIs, reviewed code, and clarified requirements with the client.</dd></div>
+    <div><dt>Result</dt><dd>A logistics platform that lets them provide those services.</dd></div>
+  </dl>
+  <ul class="stack" aria-label="HUBBED technology">
+    <li>Java</li><li>Spring Boot</li><li>AWS Lambda</li><li>Step Functions</li><li>RDS</li><li>EC2</li><li>ECS</li><li>API Gateway</li><li>WebSocket</li><li>CodePipeline</li>
+  </ul>
+</section>
+
+<section class="project" id="data-retention" aria-labelledby="retention-title">
+  <header class="project__head">
+    <p class="kicker">Digiratina <span>Data management</span></p>
+    <h2 class="title" id="retention-title">Data Retention and Archiving</h2>
+    <i class="strand-rule" data-strand="data-retention" aria-hidden="true"></i>
+    <p class="lead">Old Oracle data, moved to Aurora when its time is up.</p>
+  </header>
+  <dl class="facts">
+    <div><dt>Problem</dt><dd>Oracle table data had to be kept for specified periods and then archived.</dd></div>
+    <div><dt>Role</dt><dd>Developed the APIs and ran the team's Scrum events.</dd></div>
+    <div><dt>Result</dt><dd>A retention and archiving solution that migrates Oracle table data to Aurora after the specified periods.</dd></div>
+  </dl>
+  <ul class="stack" aria-label="Data Retention and Archiving technology">
+    <li>Java</li><li>Spring Boot</li><li>PL/SQL</li><li>Aurora</li><li>AWS</li><li>Bitbucket</li><li>JIRA</li><li>Confluence</li>
+  </ul>
+</section>
+
+<section class="project project--research" id="research" aria-labelledby="research-title">
+  <header class="project__head">
+    <p class="kicker">SLIIT <span>MSc research, 2023 to 2025</span></p>
+    <h2 class="title" id="research-title">Finding crop pests early</h2>
+    <i class="rule-quiet" aria-hidden="true"></i>
+    <p class="lead">An AI-driven multispectral imaging system for early pest detection.</p>
+  </header>
+  <dl class="facts">
+    <div><dt>Problem</dt><dd>Detect crop pests early, from multispectral images.</dd></div>
+    <div><dt>Role</dt><dd>Researched and built the system, applying machine learning and deep learning to real-world datasets.</dd></div>
+    <div><dt>Result</dt><dd>MSc in Information Technology, awarded with Second Class Upper Division Honours (GPA 3.43).</dd></div>
+  </dl>
+  <ul class="stack" aria-label="MSc research technology">
+    <li>Python</li><li>Deep learning</li><li>Machine learning</li><li>Multispectral imaging</li><li>IoT</li><li>Cloud</li>
+  </ul>
+</section>
+
+<section class="more" id="more" aria-labelledby="more-title">
+  <header class="project__head">
+    <p class="kicker">Digiratina <span>four more, one line each</span></p>
+    <h2 class="title title--small" id="more-title">And four more</h2>
+  </header>
+  <ul class="lines">
+    <li id="customer-blocklist"><h3>Customer Blocklist</h3><i class="strand-rule" data-strand="customer-blocklist" aria-hidden="true"></i><p>Microservices that let a leading telco's customers block, unblock and view blocked communications across configured channels.</p></li>
+    <li id="dtv679"><h3>DTV679</h3><i class="strand-rule" data-strand="dtv679" aria-hidden="true"></i><p>A USSD menu service and the 679 SMS portal for Pay-TV accounts, loans, PINs, packages, promos and user management.</p></li>
+    <li id="number-pool"><h3>Number Pool Management</h3><i class="strand-rule" data-strand="number-pool" aria-hidden="true"></i><p>Search, allocation and generation of GSM and CDMA numbers and patterns, with every number's status managed.</p></li>
+    <li id="document-tracking"><h3>Document Tracking</h3><i class="strand-rule" data-strand="document-tracking" aria-hidden="true"></i><p>Tracks the hard-copy documents of customer on-boarding across application types, locations and roles.</p></li>
+  </ul>
+</section>
+
+</div>
+
+<!-- ============ What the projects share ============ -->
+<section class="share" id="stack" aria-labelledby="share-title">
+  <header class="project__head">
+    <p class="kicker">Shared technology <span>how the eleven connect</span></p>
+    <h2 class="title" id="share-title">Eleven projects, one core</h2>
+    <p class="lead">Java runs through all eleven. Six more technologies tie them to each other. Pick one.</p>
+  </header>
+
+  <div class="fan" data-fan>
+    <table class="fan__table">
+      <caption class="sr">Which projects use which shared technology</caption>
+      <thead>
+        <tr>
+          <th scope="col" class="fan__corner">Project</th>
+          <th scope="col"><button type="button" data-tech="java">Java</button></th>
+          <th scope="col"><button type="button" data-tech="oracle">Oracle and PL/SQL</button></th>
+          <th scope="col"><button type="button" data-tech="aws">AWS</button></th>
+          <th scope="col"><button type="button" data-tech="azure">Azure</button></th>
+          <th scope="col"><button type="button" data-tech="angular">Angular</button></th>
+          <th scope="col"><button type="button" data-tech="mongodb">MongoDB</button></th>
+          <th scope="col"><button type="button" data-tech="dynamodb">DynamoDB</button></th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr data-project="pearlyq"><th scope="row"><a href="#pearlyq">PearlyQ</a><i class="lane" data-lane="pearlyq" aria-hidden="true"></i></th><td data-tech="java">yes</td><td></td><td data-tech="aws">yes</td><td></td><td></td><td></td><td data-tech="dynamodb">yes</td></tr>
+        <tr data-project="television-streaming"><th scope="row"><a href="#television-streaming">Television Streaming</a><i class="lane" data-lane="television-streaming" aria-hidden="true"></i></th><td data-tech="java">yes</td><td data-tech="oracle">yes</td><td></td><td></td><td></td><td data-tech="mongodb">yes</td><td></td></tr>
+        <tr data-project="onecrm"><th scope="row"><a href="#onecrm">OneCRM</a><i class="lane" data-lane="onecrm" aria-hidden="true"></i></th><td data-tech="java">yes</td><td data-tech="oracle">yes</td><td></td><td></td><td data-tech="angular">yes</td><td></td><td></td></tr>
+        <tr data-project="ifs-erp"><th scope="row"><a href="#ifs-erp">IFS ERP</a><i class="lane" data-lane="ifs-erp" aria-hidden="true"></i></th><td data-tech="java">yes</td><td data-tech="oracle">yes</td><td></td><td data-tech="azure">yes</td><td></td><td></td><td></td></tr>
+        <tr data-project="file-storage-migration"><th scope="row"><a href="#file-storage-migration">File Storage Migration</a><i class="lane" data-lane="file-storage-migration" aria-hidden="true"></i></th><td data-tech="java">yes</td><td data-tech="oracle">yes</td><td></td><td data-tech="azure">yes</td><td></td><td></td><td></td></tr>
+        <tr data-project="hubbed"><th scope="row"><a href="#hubbed">HUBBED</a><i class="lane" data-lane="hubbed" aria-hidden="true"></i></th><td data-tech="java">yes</td><td></td><td data-tech="aws">yes</td><td></td><td></td><td></td><td></td></tr>
+        <tr data-project="data-retention"><th scope="row"><a href="#data-retention">Data Retention</a><i class="lane" data-lane="data-retention" aria-hidden="true"></i></th><td data-tech="java">yes</td><td data-tech="oracle">yes</td><td data-tech="aws">yes</td><td></td><td></td><td></td><td></td></tr>
+        <tr data-project="customer-blocklist"><th scope="row"><a href="#customer-blocklist">Customer Blocklist</a><i class="lane" data-lane="customer-blocklist" aria-hidden="true"></i></th><td data-tech="java">yes</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+        <tr data-project="dtv679"><th scope="row"><a href="#dtv679">DTV679</a><i class="lane" data-lane="dtv679" aria-hidden="true"></i></th><td data-tech="java">yes</td><td></td><td></td><td></td><td data-tech="angular">yes</td><td></td><td></td></tr>
+        <tr data-project="number-pool"><th scope="row"><a href="#number-pool">Number Pool</a><i class="lane" data-lane="number-pool" aria-hidden="true"></i></th><td data-tech="java">yes</td><td></td><td></td><td></td><td></td><td data-tech="mongodb">yes</td><td data-tech="dynamodb">yes</td></tr>
+        <tr data-project="document-tracking"><th scope="row"><a href="#document-tracking">Document Tracking</a><i class="lane" data-lane="document-tracking" aria-hidden="true"></i></th><td data-tech="java">yes</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+      </tbody>
+    </table>
+    <p class="fan__say" role="status" aria-live="polite">Java: all 11 projects.</p>
+  </div>
+</section>
+
+<!-- ============ About ============ -->
+<section class="about" id="about" aria-labelledby="about-title">
+  <header class="project__head">
+    <p class="kicker">About <span>Kadawatha, Sri Lanka</span></p>
+    <h2 class="title" id="about-title">A full-stack engineer who leads</h2>
+  </header>
+
+  <div class="about__grid">
+    <div class="about__text">
+      <p class="lead">I take a feature from requirement and solution design through development, release and production support: Java and Spring Boot services, Oracle and NoSQL data, AWS and Azure, and Angular and React front ends.</p>
+      <p class="years"><strong>6+</strong> <span>years of experience</span></p>
+
+      <h3 class="label">Career</h3>
+      <ol class="career">
+        <li data-splice>
+          <p class="career__when">May 2026 to present</p>
+          <p class="career__where">Tecciance</p>
+          <p class="career__role">Associate Technical Lead</p>
+        </li>
+        <li data-splice>
+          <p class="career__when">Oct 2022 to Apr 2026</p>
+          <p class="career__where">IFS</p>
+          <p class="career__role">Software Engineer <span class="up">promoted to</span> Senior Software Engineer</p>
+        </li>
+        <li data-splice>
+          <p class="career__when">Jan 2020 to Sep 2022</p>
+          <p class="career__where">Digiratina Technology Solutions</p>
+          <p class="career__role">Associate Software Engineer <span class="up">promoted to</span> Software Engineer</p>
+        </li>
+      </ol>
+
+      <div class="creds">
+        <div>
+          <h3 class="label">Degrees</h3>
+          <ul>
+            <li><strong>MSc in Information Technology</strong> SLIIT, 2023 to 2025. Second Class Upper Division Honours, GPA 3.43.</li>
+            <li><strong>BSc in Information Technology</strong> SLIIT, 2016 to 2020. Second Class Lower Division Honours, GPA 3.23.</li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="label">Certification</h3>
+          <ul>
+            <li><strong>IFS Certified Practitioner</strong> IFS Cloud Web Developer.</li>
+          </ul>
+          <h3 class="label">Chess</h3>
+          <ul>
+            <li><strong>FIDE-rated player</strong> Championship wins at district, provincial and all-island level.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <figure class="about__photo">
+      <img src="../photos/about.webp" width="639" height="1200" alt="Charith Banneheka facing the camera with his hands clasped" loading="lazy" decoding="async">
+    </figure>
+  </div>
+</section>
+
+<!-- ============ Contact ============ -->
+<section class="contact" id="contact" aria-labelledby="contact-title">
+  <header class="project__head">
+    <p class="kicker">Contact <span>the strand ends with you</span></p>
+    <h2 class="title" id="contact-title">Open to opportunities worldwide</h2>
+    <p class="lead">And to relocating for the right role.</p>
+  </header>
+
+  <div class="contact__grid">
+    <ul class="reach">
+      <li><span>Email</span><a href="mailto:banneheka.cp@gmail.com">banneheka.cp@gmail.com</a></li>
+      <li><span>Phone</span><a href="tel:+94714243621">+94 71 424 3621</a></li>
+      <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/charith-banneheka" rel="noopener">linkedin.com/in/<wbr>charith-banneheka</a></li>
+      <li><span>GitHub</span><a href="https://github.com/CharithTechTinkerer" rel="noopener">github.com/<wbr>CharithTechTinkerer</a></li>
+      <li><span>CV</span><a class="pill" href="https://drive.google.com/uc?export=download&amp;id=1gDHnAzLh0YzqIVzo3xXnA96MqUlDy_Vd">Download CV</a></li>
+    </ul>
+
+    <form class="form" id="contact-form" novalidate>
+      <label>Name <input type="text" name="from_name" autocomplete="name" required></label>
+      <label>Email <input type="email" name="from_email" autocomplete="email" required></label>
+      <label>Subject <input type="text" name="subject" required></label>
+      <label>Message <textarea name="message" rows="5" required></textarea></label>
+      <div class="form__foot">
+        <button class="send" type="submit"><span>Send message</span><i data-rope-end aria-hidden="true"></i></button>
+        <p class="form__status" role="status" aria-live="polite"></p>
+      </div>
+      <p class="form__fallback">If sending fails, write to <a href="mailto:banneheka.cp@gmail.com">banneheka.cp@gmail.com</a>.</p>
+    </form>
+  </div>
+
+  <footer class="foot">
+    <p>Charith Banneheka · Associate Technical Lead</p>
+    <p><a href="#top">Back to the top <span aria-hidden="true">↑</span></a></p>
+  </footer>
+</section>
+
+</main>
+</body>
+</html>

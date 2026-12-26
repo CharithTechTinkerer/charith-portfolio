@@ -1,0 +1,348 @@
+/* The home screen: a matte black sheet, white type, and a gold board seen through a lens.
+   Every rule here lives under .stage. Colours and typefaces come from the page's own tokens. */
+
+.stage {
+  /* The board is drawn on a 1440 x 900 sheet that covers the stage, centred. One unit of that sheet is
+     --u on screen, and (--ox, --oy) is where its top-left corner lands, so type, portrait and board stay
+     locked together at every window size. The script sets the same values once it has measured the
+     stage; these are what the page uses until then. */
+  --vw: 100vw;
+  --vh: 100vh;
+  --bw: 1440;
+  --bh: 900;
+  --fit: 810;
+  --u: min(max(var(--vw) / var(--bw), var(--vh) / var(--bh)), var(--vh) / var(--fit));
+  --ox: calc((var(--vw) - var(--bw) * var(--u)) / 2);
+  --oy: calc((var(--vh) - var(--bh) * var(--u)) / 2);
+  /* Type follows the sheet, but on windows much narrower than the sheet's shape it follows the width
+     instead, so the name never grows into the lens. */
+  --t: min(var(--u), var(--vw) / 1380);
+  --deep: var(--gold-deep, #B8913F);
+
+  isolation: isolate;
+  /* A finger on the stage scrolls the page; the lens only takes sideways drags. */
+  touch-action: pan-y;
+  /* A still that stands in for the board until the canvas has drawn, and for good without scripts. */
+  background-image: radial-gradient(120% 90% at 56% 54%, #0C0C0F 0%, #08080A 62%, var(--bg) 100%);
+}
+
+@supports (height: 100svh) {
+  .stage { --vh: 100svh; }
+}
+
+/* ---------- Canvases ---------- */
+
+.stage .layer {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  opacity: 0;
+  transition: opacity 900ms cubic-bezier(.2, .7, .2, 1);
+}
+.stage.is-drawn .layer { opacity: 1; }
+.stage .layer--emboss { z-index: 0; }
+.stage .layer--lens { z-index: 1; }
+
+/* The native arrow gives way to the lens only where the lens is the pointer: on the open surface. */
+.stage.lens-on { cursor: none; }
+.stage.lens-on a { cursor: pointer; }
+.stage.lens-on :is(.role, .name, .lede, .caption) { cursor: text; }
+
+/* The exact pointer position inside the lens: a gold dot, with a ring when a block can be opened. */
+.stage .cursor {
+  position: absolute;
+  z-index: 6;
+  left: 0;
+  top: 0;
+  width: 0;
+  height: 0;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 160ms ease;
+}
+.stage .cursor.is-on { opacity: 1; }
+.stage .cursor::before,
+.stage .cursor::after {
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+}
+.stage .cursor::before {
+  left: -2.5px;
+  top: -2.5px;
+  width: 5px;
+  height: 5px;
+  background: var(--gold-hi);
+  box-shadow: 0 0 0 1.5px rgb(5 5 6 / .7);
+}
+.stage .cursor::after {
+  left: -13px;
+  top: -13px;
+  width: 26px;
+  height: 26px;
+  border: 1px solid var(--gold-hi);
+  opacity: 0;
+  transform: scale(.5);
+  transition: opacity 180ms ease, transform 260ms cubic-bezier(.2, .7, .2, 1);
+}
+.stage .cursor.is-link::after {
+  opacity: .9;
+  transform: scale(1);
+}
+
+/* ---------- Portrait ---------- */
+
+.stage .figure {
+  position: absolute;
+  z-index: 2;
+  margin: 0;
+  bottom: 0;
+  /* Head height stays fixed to the board, clear of the bar, while the feet stay on the bottom edge. */
+  height: calc(var(--vh) / 2 + 320 * var(--u));
+  aspect-ratio: 695 / 1440;
+  left: calc(var(--ox) + 1162 * var(--u));
+  transform: translateX(-50%);
+  pointer-events: none;
+  user-select: none;
+}
+
+.stage .figure__photo,
+.stage .figure__lit {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+/* Without WebGL the photo itself is toned down to sit in the dark room, and its lower part sinks into shadow. */
+.stage .figure__photo {
+  filter: brightness(.74) contrast(1.06) saturate(.92);
+  transition: opacity 700ms ease;
+}
+/* With scripts the photo fades in once it has loaded. Without them it is simply there. */
+.js .stage .figure__photo { opacity: 0; }
+.js .stage .figure__photo.is-loaded { opacity: 1; }
+
+.stage .figure::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, #050506 0%, rgb(5 5 6 / .82) 9%, rgb(5 5 6 / 0) 30%),
+    linear-gradient(to left, rgb(5 5 6 / .5) 0%, rgb(5 5 6 / 0) 55%);
+  /* The shadow is cut to his outline. The script hands over the photo it already loaded as the mask,
+     so the picture is never fetched or stored twice. */
+  -webkit-mask: var(--photo-mask) center / 100% 100% no-repeat;
+  mask: var(--photo-mask) center / 100% 100% no-repeat;
+  opacity: 0;
+  transition: opacity 700ms ease;
+}
+.stage .figure.has-mask::after { opacity: 1; }
+
+.stage .figure__lit {
+  opacity: 0;
+  transition: opacity 700ms ease;
+}
+.stage .figure.is-lit .figure__lit { opacity: 1; }
+.stage .figure.is-lit .figure__photo,
+.stage .figure.is-lit::after { opacity: 0; transition-delay: 500ms; }
+
+/* ---------- Type ---------- */
+
+.stage .intro {
+  position: absolute;
+  z-index: 3;
+  left: max(24px, calc(var(--ox) + 72 * var(--u)));
+  top: calc(var(--oy) + 432 * var(--u));
+  transform: translateY(-50%);
+  margin: 0;
+  /* Only the words themselves take the pointer; the gaps between them belong to the board. */
+  pointer-events: none;
+}
+.stage .intro > * { pointer-events: auto; }
+
+/* The words sit on the surface and throw a soft shadow onto the board below. On the black sheet it is
+   invisible; over the lens it keeps every letter clear of the gold. */
+.stage .role,
+.stage .lede,
+.stage .caption,
+.stage .follow {
+  text-shadow: 0 0 3px rgb(4 4 5), 0 0 7px rgb(4 4 5), 0 0 14px rgb(4 4 5 / .95), 0 0 26px rgb(4 4 5 / .8);
+}
+
+.stage .role {
+  display: flex;
+  align-items: center;
+  gap: .9em;
+  width: max-content;
+  margin: 0 0 calc(22 * var(--t));
+  font-family: var(--mono);
+  font-size: max(11px, calc(12.5 * var(--t)));
+  font-weight: 400;
+  letter-spacing: .06em;
+  line-height: 1.2;
+  color: var(--muted);
+}
+
+/* A single gold pad in front of the role ties the type to the board. */
+.stage .role::before {
+  content: "";
+  width: .62em;
+  height: .62em;
+  border-radius: 50%;
+  border: 1.5px solid var(--gold);
+  flex: none;
+}
+
+.stage .name {
+  margin: 0 0 0 -.045em;
+  width: max-content;
+  font-family: var(--sans);
+  font-size: calc(100 * var(--t));
+  font-weight: 680;
+  font-stretch: 123%;
+  font-variation-settings: "wdth" 123;
+  line-height: .93;
+  letter-spacing: -.028em;
+  color: var(--ink);
+  font-kerning: normal;
+  text-shadow: 0 0 calc(7 * var(--u)) rgb(4 4 5 / .95), 0 0 calc(22 * var(--u)) rgb(4 4 5 / .8);
+}
+.stage .name span { display: block; }
+
+.stage .lede {
+  margin: calc(30 * var(--t)) 0 0;
+  max-width: calc(480 * var(--t));
+  font-size: max(15px, calc(21 * var(--t)));
+  font-weight: 400;
+  font-stretch: 102%;
+  line-height: 1.42;
+  letter-spacing: -.004em;
+  color: var(--text);
+  text-wrap: balance;
+}
+
+/* The caption sits just above the connector, clear of it and of the rail that runs into it. */
+.stage .caption {
+  position: absolute;
+  z-index: 3;
+  left: var(--pad);
+  bottom: clamp(48px, calc(56 * var(--u)), 62px);
+  margin: 0;
+  font-family: var(--mono);
+  font-size: max(10.5px, calc(12 * var(--u)));
+  font-weight: 400;
+  letter-spacing: .04em;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+/* ---------- Project links: hidden until a keyboard user reaches them ---------- */
+
+.stage .projects ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.stage .projects a {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.stage .projects a:focus-visible {
+  z-index: 5;
+  left: var(--pad);
+  bottom: calc(clamp(48px, calc(56 * var(--u)), 62px) + 36px);
+  width: auto;
+  height: auto;
+  clip-path: none;
+  padding: 9px 14px 8px;
+  font-family: var(--mono);
+  font-size: 12.5px;
+  letter-spacing: .04em;
+  color: var(--gold-hi);
+  text-decoration: none;
+  background: #0B0B0D;
+  border: 1px solid var(--deep);
+  border-radius: 999px;
+  outline-offset: 3px;
+}
+
+/* ---------- Phone: its own sheet, 390 units wide ---------- */
+
+@media (max-width: 700px), (max-aspect-ratio: 1 / 1) {
+  /* The tall sheet is as wide as the stage and hangs from its top edge. On a short stage it shrinks a
+     little, so the lens, the caption and the connector all still fit under the name. */
+  .stage {
+    --bw: 390;
+    --fit: 730;
+    --u: min(var(--vw) / var(--bw), var(--vh) / var(--fit));
+    --oy: 0px;
+    --t: var(--u);
+  }
+
+  .stage .intro {
+    left: calc(var(--ox) + 24 * var(--u));
+    top: calc(var(--oy) + 92 * var(--u));
+    transform: none;
+  }
+  .stage .role {
+    margin-bottom: calc(16 * var(--u));
+    font-size: calc(11 * var(--u));
+  }
+  .stage .name {
+    font-size: calc(54 * var(--u));
+    line-height: .95;
+  }
+  .stage .lede {
+    margin-top: calc(20 * var(--u));
+    max-width: calc(330 * var(--u));
+    font-size: calc(17 * var(--u));
+    line-height: 1.4;
+  }
+
+  /* Here blocks lie under the name itself, so the words throw a deeper shadow onto the board. */
+  .stage .name {
+    text-shadow: 0 0 calc(5 * var(--u)) rgb(4 4 5), 0 0 calc(12 * var(--u)) rgb(4 4 5 / .95), 0 0 calc(26 * var(--u)) rgb(4 4 5 / .85);
+  }
+  .stage .role,
+  .stage .lede {
+    text-shadow: 0 0 2px rgb(4 4 5), 0 0 5px rgb(4 4 5), 0 0 9px rgb(4 4 5), 0 0 14px rgb(4 4 5), 0 0 22px rgb(4 4 5 / .95), 0 0 34px rgb(4 4 5 / .85);
+  }
+
+  /* Two lines, lined up with the name, between the lens and the connector. */
+  .stage .caption {
+    left: calc(var(--ox) + 24 * var(--u));
+    bottom: calc(30px + 22 * var(--u));
+    max-width: calc(236 * var(--u));
+    font-size: calc(10.5 * var(--u));
+    letter-spacing: .01em;
+  }
+
+  /* The portrait stands to the right of the connector's cue and below the last row of blocks. */
+  .stage .figure {
+    height: min(calc(420 * var(--u)), calc(var(--vh) - 396 * var(--u)));
+    left: auto;
+    right: calc(-56 * var(--u));
+    transform: none;
+  }
+
+  .stage .projects a:focus-visible {
+    left: calc(var(--ox) + 24 * var(--u));
+    bottom: calc(30px + 70 * var(--u));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .stage .layer,
+  .stage .figure__photo,
+  .stage .figure__lit,
+  .stage .figure::after { transition: none; }
+}
