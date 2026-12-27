@@ -114,7 +114,7 @@ main { position: relative; z-index: 2; }
 @keyframes nudge { 0%, 100% { transform: none; } 50% { transform: translateY(.25rem); } }
 
 /* ---------- shared section pieces ---------- */
-.project, .more, .share, .expertise, .about, .contact { position: relative; padding: clamp(6.875rem, 19vh, 12.5rem) var(--pad) 0 var(--gutter); }
+.project, .more, .share, .expertise, .about, .contact, .brief { position: relative; padding: clamp(6.875rem, 19vh, 12.5rem) var(--pad) 0 var(--gutter); }
 
 .kicker { display: flex; flex-wrap: wrap; align-items: baseline; gap: .25rem .875rem; font: 400 .8125rem/1.4 var(--mono); letter-spacing: .02em; color: var(--ink); }
 .kicker::before { content: ""; width: 1.625rem; height: 1px; align-self: center; background: var(--core); }
@@ -376,6 +376,15 @@ html:not(.has-strands) .lane { background: linear-gradient(90deg, rgba(243, 213,
 /* Study is not a splice on the rope: those marks are for the jobs. */
 .career--study li::before, .career--study li::after { content: none; }
 .up { margin: 0 .35em; padding: 2px .5rem .1875rem; border: 1px solid rgba(217, 180, 91, .45); border-radius: 62.4375rem; font: 400 .6875rem/1 var(--mono); color: var(--gold-hi); white-space: nowrap; }
+/* The same jobs in one line each, straight after the home screen. It starts as low as PearlyQ used to, clear of the strands gathering into the rope. */
+.brief { padding-top: clamp(6rem, 16vh, 10.625rem); }
+.brief .career { margin-top: clamp(1.25rem, 3vh, 1.875rem); }
+.brief .visit { margin-top: 1.125rem; }
+@media (min-width: 1081px) {
+  .career--brief li { grid-template-columns: 11.5em minmax(0, 5fr) minmax(0, 6fr); align-items: baseline; }
+  .career--brief .career__when { grid-row: auto; padding-top: 0; }
+  .career--brief .career__role { margin-top: 0; }
+}
 .creds { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 clamp(1.5rem, 3.4vw, 3.25rem); }
 .creds li { margin-bottom: .75rem; font-size: .96875rem; line-height: 1.5; }
 .creds strong { display: block; font-weight: 540; color: var(--ink); }
@@ -459,7 +468,7 @@ html:not(.has-strands) .lane { background: linear-gradient(90deg, rgba(243, 213,
 @media (max-width: 760px) {
   body { font-size: 1rem; }
   .bar { height: 3.75rem; }
-  .project, .more, .share, .expertise, .about, .contact { padding-top: 5.5rem; }
+  .project, .more, .share, .expertise, .about, .contact, .brief { padding-top: 5.5rem; }
   .title--xl { font-size: min(17vw, 6rem); }
   .facts, .facts--two, .facts--four { grid-template-columns: minmax(0, 1fr); gap: 1.375rem; }
   .facts > :first-child { grid-column: auto; }
