@@ -1,0 +1,721 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Charith Banneheka · Associate Technical Lead</title>
+<meta name="description" content="Charith Banneheka, Associate Technical Lead. A full-stack engineer passionate about AI-driven solutions and cloud computing, building systems for telecom, ERP, logistics and online retail.">
+<meta name="theme-color" content="#07080A">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2307080A'/%3E%3Ccircle cx='16' cy='16' r='9' fill='none' stroke='%23D9B45B' stroke-width='2'/%3E%3Ccircle cx='16' cy='16' r='3' fill='%23FF5B2E'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="preload" as="font" type="font/woff2" crossorigin href="https://cdn.jsdelivr.net/npm/@fontsource-variable/geist@6.0.0/files/geist-latin-wght-normal.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="https://cdn.jsdelivr.net/npm/@fontsource-variable/geist-mono@6.0.0/files/geist-mono-latin-wght-normal.woff2">
+<link rel="preload" as="image" href="../photos/hero.webp">
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="hero/hero.css">
+<script>
+  // Marks that scripts run, and keeps a list of errors for checks.
+  document.documentElement.classList.add('js');
+  window.__errors = [];
+  addEventListener('error', function (e) { window.__errors.push(String(e.message || e.error || e)); });
+  addEventListener('unhandledrejection', function (e) { window.__errors.push(String((e.reason && e.reason.message) || e.reason)); });
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/gsap.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/ScrollTrigger.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/SplitText.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4.4.1/dist/email.min.js"></script>
+<script type="module" src="js/main.js"></script>
+</head>
+<body>
+<a class="skip" href="#pearlyq">Skip to the work</a>
+
+<!-- Always there: jumps to any project, the CV and contact. -->
+<header class="bar">
+  <a class="bar__name" href="#top">Charith Banneheka</a>
+  <nav class="bar__links" aria-label="Primary">
+    <a href="#pearlyq">Work</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+    <a class="pill" href="https://drive.google.com/uc?export=download&amp;id=1KUvxHvIKUYxgDwvwMqO6Xz2FIJYKKGOx">CV</a>
+    <button class="bar__menu" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+  </nav>
+</header>
+
+<nav class="menu" id="menu" aria-label="All sections" hidden>
+  <div class="menu__sheet">
+    <button class="menu__close" type="button">Close</button>
+    <p class="menu__head">Projects</p>
+    <ul class="menu__projects">
+      <li><a href="#pearlyq">PearlyQ <span>Personal project</span></a></li>
+      <li><a href="#television-streaming">Television Streaming Platform <span>Tecciance</span></a></li>
+      <li><a href="#onecrm">OneCRM Customer-Care Views <span>Tecciance</span></a></li>
+      <li><a href="#ifs-erp">IFS ERP <span>IFS</span></a></li>
+      <li><a href="#file-storage-migration">File Storage Migration Tool <span>IFS</span></a></li>
+      <li><a href="#hubbed">HUBBED <span>Digiratina</span></a></li>
+      <li><a href="#data-retention">Data Retention and Archiving <span>Digiratina</span></a></li>
+      <li><a href="#research">MSc research <span>SLIIT</span></a></li>
+      <li><a href="#customer-blocklist">Customer Blocklist <span>Digiratina</span></a></li>
+      <li><a href="#dtv679">DTV679 <span>Digiratina</span></a></li>
+      <li><a href="#number-pool">Number Pool Management <span>Digiratina</span></a></li>
+      <li><a href="#document-tracking">Document Tracking <span>Digiratina</span></a></li>
+    </ul>
+    <p class="menu__head">More</p>
+    <ul class="menu__more">
+      <li><a href="#top">Home</a></li>
+      <li><a href="#stack">What the projects share</a></li>
+      <li><a href="#expertise">What I do</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="https://drive.google.com/uc?export=download&amp;id=1KUvxHvIKUYxgDwvwMqO6Xz2FIJYKKGOx">Download CV</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- The strands of light that run through the whole page. Decoration only: every fact is in the text. -->
+<canvas class="strands" id="strands" aria-hidden="true"></canvas>
+
+<main>
+
+<!-- ============ Home ============ -->
+<section class="stage" id="top" aria-labelledby="name">
+  <canvas class="layer layer--emboss" aria-hidden="true"></canvas>
+  <canvas class="layer layer--lens" aria-hidden="true"></canvas>
+
+  <figure class="figure">
+    <img class="figure__photo" src="../photos/hero.webp" width="695" height="1440" alt="Charith Banneheka standing in a grey check suit and a navy tie with roses, looking at the camera" decoding="async">
+    <canvas class="figure__lit" aria-hidden="true"></canvas>
+  </figure>
+
+  <div class="intro">
+    <p class="role">Associate Technical Lead</p>
+    <h1 class="name" id="name">Charith <span>Banneheka</span></h1>
+    <p class="lede">I’m a full-stack engineer, passionate about AI-driven solutions and cloud computing.</p>
+    <p class="lede lede--more">With over six years in enterprise software, spanning the industry’s shift to AI, I pair proven engineering fundamentals with AI-assisted development to build robust, scalable systems. I thrive on complex problems and on turning ideas into impactful digital solutions.</p>
+  </div>
+
+  <p class="caption">Move the lens. I build the surface, and what runs under it.</p>
+
+  <!-- Where the board ends and the strands begin. The board draws its gold connector exactly here. -->
+  <i class="connector" data-rope-start aria-hidden="true"></i>
+  <a class="follow" href="#career">Follow the light <span aria-hidden="true">↓</span></a>
+
+  <nav class="projects" aria-label="Projects on the board">
+    <ul>
+      <li><a href="#pearlyq" data-block="pearlyq">PearlyQ</a></li>
+      <li><a href="#television-streaming" data-block="television-streaming">Television Streaming</a></li>
+      <li><a href="#onecrm" data-block="onecrm">OneCRM</a></li>
+      <li><a href="#ifs-erp" data-block="ifs-erp">IFS ERP</a></li>
+      <li><a href="#file-storage-migration" data-block="file-storage-migration">File Storage Migration</a></li>
+      <li><a href="#hubbed" data-block="hubbed">HUBBED</a></li>
+      <li><a href="#data-retention" data-block="data-retention">Data Retention and Archiving</a></li>
+      <li><a href="#customer-blocklist" data-block="customer-blocklist">Customer Blocklist</a></li>
+      <li><a href="#dtv679" data-block="dtv679">DTV679</a></li>
+      <li><a href="#number-pool" data-block="number-pool">Number Pool</a></li>
+      <li><a href="#document-tracking" data-block="document-tracking">Document Tracking</a></li>
+    </ul>
+  </nav>
+</section>
+
+<!-- ============ Career, in three lines ============ -->
+<!-- Where I have worked, in short, before the work itself. The full career is in About. -->
+<section class="brief" id="career" aria-labelledby="brief-title">
+  <h2 class="kicker" id="brief-title">Career <span>6+ years of experience</span></h2>
+  <ol class="career career--brief">
+    <li>
+      <p class="career__when">May 2026 to present</p>
+      <p class="career__where">Tecciance</p>
+      <p class="career__role">Associate Technical Lead</p>
+    </li>
+    <li>
+      <p class="career__when">Oct 2022 to Apr 2026</p>
+      <p class="career__where">IFS</p>
+      <p class="career__role">Senior Software Engineer</p>
+    </li>
+    <li>
+      <p class="career__when">Jan 2020 to Oct 2022</p>
+      <p class="career__where">Digiratina Technology Solutions</p>
+      <p class="career__role">Software Engineer</p>
+    </li>
+  </ol>
+  <p class="visit"><a href="#career-detail">Career in detail <span aria-hidden="true">↓</span></a></p>
+</section>
+
+<!-- ============ Work ============ -->
+<div class="work" id="work">
+
+<section class="project project--lead" id="pearlyq" aria-labelledby="pearlyq-title">
+  <header class="project__head">
+    <p class="kicker">Personal project <span>Solution Architect and sole Full-Stack Developer</span></p>
+    <h2 class="title title--xl" id="pearlyq-title">PearlyQ</h2>
+    <div class="project__intro">
+      <p class="sub">E-commerce and business management platform</p>
+      <p class="lead">An online store and the business management system behind it, built as one platform and designed specifically for PearlyQ, a handmade luxury bag brand. Live at <a href="https://pearlyqdesigns.com" rel="noopener">pearlyqdesigns.com</a>.</p>
+      <p class="lead lead--next">Most pieces exist only once, but they sell in four places: the website, partner shops, market stalls and wholesale. One platform keeps one stock and one profit across all four, so the same bag is never sold twice.</p>
+    </div>
+  </header>
+
+  <dl class="facts facts--four">
+    <div><dt>Problem</dt><dd>The same handmade pieces sell in four places, each with its own prices, payments and returns. Stock, money and profit have to be right in all of them, often from a phone at a market stall.</dd></div>
+    <div><dt>Role</dt><dd>Solution architect and sole full-stack developer. I designed the architecture, built three Spring Boot services and two React apps, and took them to production: cloud setup, security, monitoring and releases. Built with the assistance of AI.</dd></div>
+    <div><dt>Result</dt><dd>Live since November 2026. In a load test, ten buyers went for the last bag at the same moment and exactly one got it. New versions go live without downtime.</dd></div>
+    <div><dt>Testing</dt><dd>Backed by a Playwright end-to-end suite: 1,200+ tests covering all 225 API endpoints, across the store and the business management system.</dd></div>
+  </dl>
+
+  <!-- The solution diagram: one order followed through the platform in six steps.
+       The boxes are HTML and the lines SVG, both placed in the units of one sheet, 1240 wide and from 12 to 584 down.
+       Without scripts everything is lit and the button stays hidden. -->
+  <div class="flow" data-flow>
+    <header class="flow__head">
+      <div class="flow__words">
+        <h3 class="flow__title">One order, six steps</h3>
+        <p class="flow__hint" hidden>Place an order and follow it through the platform.</p>
+        <p class="flow__now" role="status" aria-live="polite" hidden></p>
+      </div>
+      <button class="send flow__go" type="button" data-flow-go hidden>Place an order</button>
+    </header>
+
+    <div class="flow__map" role="img" aria-label="Solution diagram of PearlyQ. The online store, the business management system and the payment providers reach three Java services through API Gateway. The store service holds stock in the BMS service, and a queue passes messages to the notification service, which sends emails and WhatsApp alerts. The data is in DynamoDB, and a Lambda keeps the history of every change.">
+      <svg class="flow__lines" viewBox="0 12 1240 572" aria-hidden="true" focusable="false">
+        <!-- Two thin lines that stay quiet until a step uses them. -->
+        <path class="flow__thin" d="M740 315H830"/>
+        <path class="flow__thin" d="M1010 115H1080"/>
+        <!-- The path of an order: a soft halo under a bright core. -->
+        <g class="flow__halo"><path d="M250 315H480"/><path d="M610 270V160"/><path d="M250 535H346Q358 535 358 523V327"/><path d="M610 360V490"/><path d="M740 535H785M785 535Q785 510 797 510H830M785 535Q785 560 797 560H830"/><path d="M250 115H480"/><path d="M740 115H830"/></g>
+        <g class="flow__core"><path d="M250 315H480"/><path d="M610 270V160"/><path d="M250 535H346Q358 535 358 523V327"/><path d="M610 360V490"/><path d="M740 535H785M785 535Q785 510 797 510H830M785 535Q785 560 797 560H830"/><path d="M250 115H480"/><path d="M740 115H830"/></g>
+        <!-- One lit copy of the lines of each step, drawn in the order of data-seq.
+             data-parts names the boxes a line lights and how far along it each one is, from 0 to 1. -->
+        <path class="flow__run" pathLength="100" data-step="1" data-seq="1" data-parts="store:0 door:.3 store-service:1" d="M250 315H480"/>
+        <path class="flow__run" pathLength="100" data-step="2" data-seq="1" data-parts="store-service:0 bms-service:1" d="M610 270V160"/>
+        <path class="flow__run" pathLength="100" data-step="2" data-seq="2" data-parts="dynamodb:1" d="M740 115H830"/>
+        <path class="flow__run" pathLength="100" data-step="3" data-seq="1" data-parts="payments:0 door:.16 store-service:1" d="M250 535H346Q358 535 358 523V315H480"/>
+        <path class="flow__run" pathLength="100" data-step="4" data-seq="1" data-parts="store-service:0 queue:.36 notification:1" d="M610 360V490"/>
+        <path class="flow__run" pathLength="100" data-step="4" data-seq="2" data-parts="ses:1" d="M740 535H785Q785 510 797 510H830"/>
+        <path class="flow__run" pathLength="100" data-step="4" data-seq="2" data-parts="whatsapp:1" d="M740 535H785Q785 560 797 560H830"/>
+        <path class="flow__run" pathLength="100" data-step="5" data-seq="1" data-parts="bms:0 door:.3 bms-service:1" d="M250 115H480"/>
+        <path class="flow__run" pathLength="100" data-step="5" data-seq="2" data-parts="dynamodb:1" d="M740 115H830"/>
+        <path class="flow__run" pathLength="100" data-step="5" data-seq="3" data-parts="lambda:1" d="M1010 115H1080"/>
+        <path class="flow__run" pathLength="100" data-step="6" data-seq="1" data-parts="dynamodb:0 bms-service:1" d="M830 115H740"/>
+      </svg>
+
+      <p class="flow__label" style="--x:20">People and partners</p>
+      <p class="flow__label flow__label--mid" style="--x:358">Front door</p>
+      <p class="flow__label" style="--x:480">Java 21, Spring Boot</p>
+      <p class="flow__label" style="--x:830">Data and messages</p>
+
+      <div class="flow__box" data-part="bms" style="--x:20;--y:70;--w:230;--h:90"><b>BMS</b><span>business management system</span><span>React · for the team</span></div>
+      <div class="flow__box" data-part="store" style="--x:20;--y:270;--w:230;--h:90"><b>Online store</b><span>pearlyqdesigns.com</span><span>React · for customers</span></div>
+      <div class="flow__box" data-part="payments" style="--x:20;--y:490;--w:230;--h:90"><b>OnePay and Koko</b><span>card and pay-later payments</span></div>
+      <div class="flow__box flow__box--door" data-part="door" style="--x:320;--y:70;--w:76;--h:510"><b>API Gateway</b></div>
+      <div class="flow__box" data-part="bms-service" style="--x:480;--y:70;--w:260;--h:90"><b>BMS service</b><span>stock, sales, costs, reports</span></div>
+      <div class="flow__box" data-part="store-service" style="--x:480;--y:270;--w:260;--h:90"><b>Store service</b><span>catalogue, checkout, payments</span></div>
+      <div class="flow__box" data-part="queue" style="--x:545;--y:407;--w:130;--h:38"><b>SQS queue</b></div>
+      <div class="flow__box" data-part="notification" style="--x:480;--y:490;--w:260;--h:90"><b>Notification service</b><span>order emails, team alerts</span></div>
+      <div class="flow__box" data-part="dynamodb" style="--x:830;--y:70;--w:180;--h:290"><b>DynamoDB</b><span>products, stock,</span><span>orders, sales, costs</span></div>
+      <div class="flow__box" data-part="ses" style="--x:830;--y:490;--w:180;--h:40"><b>SES email</b></div>
+      <div class="flow__box" data-part="whatsapp" style="--x:830;--y:540;--w:180;--h:40"><b>WhatsApp</b></div>
+      <div class="flow__box" data-part="lambda" style="--x:1080;--y:70;--w:140;--h:90"><b>Lambda</b><span>history of</span><span>every change</span></div>
+
+      <div class="flow__around" style="--x:1080;--y:274">
+        <p>Around it</p>
+        <ul>
+          <li><b>S3 and CloudFront</b><span>photos</span></li>
+          <li><b>Google</b><span>sign-in</span></li>
+          <li><b>Cloudflare</b><span>human check</span></li>
+          <li><b>CloudWatch</b><span>alarms</span></li>
+          <li><b>Amplify, Railway</b><span>hosting</span></li>
+        </ul>
+      </div>
+
+      <!-- Arrowheads and step numbers sit above the boxes. data-steps: the steps an arrowhead belongs to. -->
+      <svg class="flow__marks" viewBox="0 12 1240 572" aria-hidden="true" focusable="false">
+        <path class="flow__tip" data-steps="1 3" d="M479 315l-9-5v10z"/>
+        <path class="flow__tip" data-steps="2" d="M610 162l-5 9h10z"/>
+        <path class="flow__tip" data-steps="3" d="M319 535l-9-5v10z"/>
+        <path class="flow__tip" data-steps="3" d="M358 326l-5 9h10z"/>
+        <path class="flow__tip" data-steps="4" d="M610 406l-5-9h10z"/>
+        <path class="flow__tip" data-steps="4" d="M610 489l-5-9h10z"/>
+        <path class="flow__tip" data-steps="4" d="M829 510l-9-5v10z"/>
+        <path class="flow__tip" data-steps="4" d="M829 560l-9-5v10z"/>
+        <path class="flow__tip" data-steps="5" d="M479 115l-9-5v10z"/>
+        <path class="flow__tip" data-steps="6" d="M741 115l9-5v10z"/>
+        <g class="flow__dot" data-step="1"><circle cx="278" cy="315" r="13"/><text x="278" y="320" font-size="14">1</text></g>
+        <g class="flow__dot" data-step="2"><circle cx="610" cy="218" r="13"/><text x="610" y="223" font-size="14">2</text></g>
+        <g class="flow__dot" data-step="3"><circle cx="278" cy="535" r="13"/><text x="278" y="540" font-size="14">3</text></g>
+        <g class="flow__dot" data-step="4"><circle cx="610" cy="381" r="13"/><text x="610" y="386" font-size="14">4</text></g>
+        <g class="flow__dot" data-step="5"><circle cx="278" cy="115" r="13"/><text x="278" y="120" font-size="14">5</text></g>
+        <g class="flow__dot" data-step="6"><circle cx="790" cy="115" r="13"/><text x="790" y="120" font-size="14">6</text></g>
+      </svg>
+    </div>
+
+    <!-- The six steps. On a narrow window they are the whole diagram: each lists its parts in the order the order reaches them. -->
+    <ol class="flow__steps" role="list">
+      <li class="flow__step" data-step="1">
+        <button type="button"><i aria-hidden="true">1</i><strong>Checkout</strong><span>The shop sends the order. It carries its own id, so a double tap never makes two orders.</span></button>
+        <ul class="flow__chain"><li><span>Online store</span></li><li><span>API Gateway</span></li><li><span>Store service</span></li></ul>
+      </li>
+      <li class="flow__step" data-step="2">
+        <button type="button"><i aria-hidden="true">2</i><strong>Hold the bag</strong><span>One database transaction holds the piece, so nobody else can buy it.</span></button>
+        <ul class="flow__chain"><li><span>Store service</span></li><li><span>BMS service</span></li><li><span>DynamoDB</span></li></ul>
+      </li>
+      <li class="flow__step" data-step="3">
+        <button type="button"><i aria-hidden="true">3</i><strong>Pay</strong><span>Every payment message is verified before the order counts as paid. Not paid in time? Back on sale.</span></button>
+        <ul class="flow__chain"><li><span>OnePay and Koko</span></li><li><span>API Gateway</span></li><li><span>Store service</span></li></ul>
+      </li>
+      <li class="flow__step" data-step="4">
+        <button type="button"><i aria-hidden="true">4</i><strong>Tell everyone</strong><span>Emails and WhatsApp alerts go through a queue. A failed one is retried, then raises an alarm.</span></button>
+        <ul class="flow__chain"><li><span>Store service</span></li><li><span>SQS queue</span></li><li><span>Notification service</span></li><li><span>SES email</span><span>WhatsApp</span></li></ul>
+      </li>
+      <li class="flow__step" data-step="5">
+        <button type="button"><i aria-hidden="true">5</i><strong>Pack and send</strong><span>The team moves the order along in the BMS. Every change is recorded: who, when and what.</span></button>
+        <ul class="flow__chain"><li><span>BMS</span></li><li><span>API Gateway</span></li><li><span>BMS service</span></li><li><span>DynamoDB</span></li><li><span>Lambda</span></li></ul>
+      </li>
+      <li class="flow__step" data-step="6">
+        <button type="button"><i aria-hidden="true">6</i><strong>One profit</strong><span>The sale joins partner shops, stalls and wholesale in one report, after every cost.</span></button>
+        <ul class="flow__chain"><li><span>DynamoDB</span></li><li><span>BMS service</span></li></ul>
+      </li>
+    </ol>
+    <p class="flow__also"><span>Around it</span> S3 and CloudFront (photos), Google (sign-in), Cloudflare (human check), CloudWatch (alarms), Amplify and Railway (hosting).</p>
+  </div>
+
+  <!-- One strand goes in, 225 fibres come out: one per API endpoint, carrying one pulse per end-to-end test. -->
+  <figure class="burst" aria-labelledby="burst-caption">
+    <div class="burst__field" data-burst="pearlyq" aria-hidden="true"></div>
+    <figcaption class="burst__numbers" id="burst-caption">
+      <p><strong>225</strong> <span>API endpoints</span></p>
+      <p><strong>1,200+</strong> <span>end-to-end tests</span></p>
+      <p class="burst__note">Every endpoint is covered. Here each one is a fibre, and each test a pulse of light.</p>
+    </figcaption>
+  </figure>
+
+  <!-- A small model of the transactional stock hold: two checkout requests for the last unit, and only one can have it. -->
+  <div class="race" data-race>
+    <div class="race__text">
+      <h3 class="race__title">Transactional stock hold</h3>
+      <p>Two checkout requests arrive for the last unit in stock. The hold is transactional: the first request takes it and the second is rejected, so the unit is never oversold. Send both.</p>
+      <p class="race__status" role="status" aria-live="polite">No checkout request sent yet.</p>
+    </div>
+    <div class="race__board">
+      <button class="race__buyer" type="button" data-race-in="a">Checkout A <kbd>A</kbd></button>
+      <button class="race__buyer" type="button" data-race-in="b">Checkout B <kbd>L</kbd></button>
+      <svg class="race__lines" aria-hidden="true"></svg>
+      <span class="race__piece" data-race-goal>Last unit in stock</span>
+    </div>
+  </div>
+
+  <ul class="stack" aria-label="PearlyQ technology">
+    <li>Java 21</li><li>Spring Boot</li><li>React</li><li>Tailwind CSS</li><li>DynamoDB</li><li>API Gateway</li><li>SQS</li><li>SES</li><li>S3</li><li>CloudFront</li><li>Lambda</li><li>CloudWatch</li><li>Docker</li><li>Playwright</li><li>k6</li>
+  </ul>
+  <p class="visit"><a href="https://pearlyqdesigns.com" rel="noopener">Visit pearlyqdesigns.com <span aria-hidden="true">↗</span></a></p>
+</section>
+
+<section class="project" id="television-streaming" aria-labelledby="tv-title">
+  <header class="project__head">
+    <p class="kicker">Tecciance <span>Associate Technical Lead</span></p>
+    <h2 class="title" id="tv-title">Television Streaming Platform</h2>
+    <i class="strand-rule" data-strand="television-streaming" aria-hidden="true"></i>
+    <div class="project__intro">
+      <p class="sub">Smart TV and VIU subscriptions, payments and provisioning</p>
+      <p class="lead">The common API microservices behind a leading telco’s Smart TV and VIU streaming apps.</p>
+    </div>
+  </header>
+  <dl class="facts">
+    <div><dt>Problem</dt><dd>The apps needed card payments for customers on other networks and abroad, subscriptions that renew and disconnect automatically, and account deletion that cleans up across services.</dd></div>
+    <div><dt>Role</dt><dd>I lead the backend and integration work, from requirement analysis and solution design through development, releases and production support. I also prepared the database change packages and production migration scripts.</dd></div>
+    <div><dt>Result</dt><dd>Delivered card payments through a payment gateway for other-network and international customers, saved-card management, automatic subscription renewals and disconnections, TVOD rentals, transaction history, and account deletion with an asynchronous clean-up across services. Resolved SonarQube quality-gate issues.</dd></div>
+  </dl>
+  <ul class="stack" aria-label="Television Streaming Platform technology">
+    <li>Java 17</li><li>Spring Boot</li><li>Microservices</li><li>Oracle SQL / PL/SQL</li><li>MongoDB</li><li>Angular</li><li>REST APIs</li><li>JUnit / Mockito</li><li>SonarQube</li><li>GitLab</li><li>Postman</li>
+  </ul>
+
+  <article class="project__with" id="onecrm" aria-labelledby="onecrm-title">
+    <p class="kicker">With it <span>Mobile and Smart TV streaming views in the CRM hotline and dashboard</span></p>
+    <h3 class="title title--sub" id="onecrm-title">OneCRM Customer-Care Views</h3>
+    <i class="strand-rule" data-strand="onecrm" aria-hidden="true"></i>
+    <div class="detail">
+      <dl class="facts facts--two">
+        <div><dt>Problem</dt><dd>A leading telco’s customer-care agents had to see and act on a customer’s streaming account from the OneCRM hotline and dashboard.</dd></div>
+        <div><dt>Role and result</dt><dd>Built and extended the mobile and Smart TV streaming views they use: subscriptions, transaction history, unsubscriptions and TVOD rentals with payment details, agent-initiated unsubscription, and device-type and status indicators.</dd></div>
+      </dl>
+      <ul class="stack" aria-label="OneCRM technology">
+        <li>Angular</li><li>TypeScript</li><li>Java</li><li>Spring</li><li>Oracle</li><li>REST APIs</li>
+      </ul>
+    </div>
+  </article>
+</section>
+
+<section class="project" id="ifs-erp" aria-labelledby="ifs-title">
+  <header class="project__head">
+    <p class="kicker">IFS <span>Senior Software Engineer</span></p>
+    <h2 class="title" id="ifs-title">IFS ERP</h2>
+    <i class="strand-rule" data-strand="ifs-erp" aria-hidden="true"></i>
+    <div class="project__intro">
+      <p class="sub">ERP product enhancement</p>
+      <p class="lead">Development and enhancement of the IFS ERP product suite, in a global, product-based environment.</p>
+    </div>
+  </header>
+  <dl class="facts">
+    <div><dt>Problem</dt><dd>A global ERP product has to keep gaining features while staying stable, fast and usable.</dd></div>
+    <div><dt>Role</dt><dd>Backend engineering and PL/SQL development, with Java and .NET components, working with cross-functional teams: architects, QA, product management and customer-facing teams.</dd></div>
+    <div><dt>Result</dt><dd>High-quality features and enhancements: new functionality, cloud-enabled solutions and tooling improvements that support the product’s stability, performance and usability.</dd></div>
+  </dl>
+  <ul class="stack" aria-label="IFS ERP technology">
+    <li>PL/SQL</li><li>Java</li><li>.NET</li><li>PL/SQL Developer</li><li>Azure</li><li>IFS Developer Studio</li><li>APF</li><li>IFS Connect</li>
+  </ul>
+
+  <article class="project__with" id="file-storage-migration" aria-labelledby="fsm-title">
+    <p class="kicker">With it <span>Cloud migration solution</span></p>
+    <h3 class="title title--sub" id="fsm-title">File Storage Migration Tool</h3>
+    <i class="strand-rule" data-strand="file-storage-migration" aria-hidden="true"></i>
+    <div class="detail">
+      <dl class="facts facts--two">
+        <div><dt>Problem</dt><dd>IFS customers moving from one cloud track to another have to take their data with them.</dd></div>
+        <div><dt>Role and result</dt><dd>Developed new features for the tool that migrates it. It handles many data types, including images, audio files and documents, for a seamless transfer during cloud migrations.</dd></div>
+      </dl>
+      <ul class="stack" aria-label="File Storage Migration Tool technology">
+        <li>Java</li><li>PL/SQL</li><li>Azure</li><li>Bitbucket</li><li>JIRA</li><li>Confluence</li>
+      </ul>
+    </div>
+  </article>
+</section>
+
+<section class="project" id="hubbed" aria-labelledby="hubbed-title">
+  <header class="project__head">
+    <p class="kicker">Digiratina <span>Logistics platform</span></p>
+    <h2 class="title" id="hubbed-title">HUBBED</h2>
+    <i class="strand-rule" data-strand="hubbed" aria-hidden="true"></i>
+    <div class="project__intro">
+      <p class="sub">Click and pick, drop-off</p>
+      <p class="lead">Click and collect, and returns, through retail parcel pick-up locations that are open 24/7.</p>
+    </div>
+  </header>
+  <dl class="facts">
+    <div><dt>Problem</dt><dd>Retailers and logistics companies wanted to offer click and collect and returns services through 24/7 retail parcel pick-up locations.</dd></div>
+    <div><dt>Role</dt><dd>Developed high-quality APIs for the platform, conducted code reviews, and worked with the client to clarify requirements.</dd></div>
+    <div><dt>Result</dt><dd>A logistics platform that enables them to provide those services.</dd></div>
+  </dl>
+  <ul class="stack" aria-label="HUBBED technology">
+    <li>Java</li><li>Spring Boot</li><li>Angular</li><li>AWS Lambda</li><li>Step Functions</li><li>RDS</li><li>EC2</li><li>ECS</li><li>API Gateway</li><li>WebSocket</li><li>CodePipeline</li>
+  </ul>
+</section>
+
+<section class="project" id="data-retention" aria-labelledby="retention-title">
+  <header class="project__head">
+    <p class="kicker">Digiratina <span>Data management system</span></p>
+    <h2 class="title" id="retention-title">Data Retention and Archiving</h2>
+    <i class="strand-rule" data-strand="data-retention" aria-hidden="true"></i>
+    <div class="project__intro">
+      <p class="lead">Oracle table data, migrated to Aurora after specified periods.</p>
+    </div>
+  </header>
+  <dl class="facts">
+    <div><dt>Problem</dt><dd>Oracle table data had to be retained for specified periods and then archived.</dd></div>
+    <div><dt>Role</dt><dd>Developed high-quality APIs and ensured effective Scrum event management.</dd></div>
+    <div><dt>Result</dt><dd>A data retention and archiving solution that migrates Oracle table data to Aurora after the specified periods.</dd></div>
+  </dl>
+  <ul class="stack" aria-label="Data Retention and Archiving technology">
+    <li>Java</li><li>Spring Boot</li><li>PL/SQL</li><li>Aurora</li><li>AWS</li><li>Bitbucket</li><li>JIRA</li><li>Confluence</li>
+  </ul>
+</section>
+
+<section class="project project--research" id="research" aria-labelledby="research-title">
+  <header class="project__head">
+    <p class="kicker">SLIIT <span>MSc research, 2024 to 2025</span></p>
+    <h2 class="title" id="research-title">Finding crop pests early</h2>
+    <i class="rule-quiet" aria-hidden="true"></i>
+    <div class="project__intro">
+      <p class="sub">Research in artificial intelligence</p>
+      <p class="lead">An AI-driven multispectral imaging system for early pest detection, developed on real-world datasets.</p>
+    </div>
+  </header>
+  <dl class="facts">
+    <div><dt>Problem</dt><dd>Detect crop pests early, from multispectral images.</dd></div>
+    <div><dt>Role</dt><dd>Conducted the research and developed the system end to end. Most of my work was plant multispectral image analysis code written in Python, using deep-learning models such as CNN, Mask R-CNN and YOLO, integrated with cloud-native architectures and scalable backend services.</dd></div>
+    <div><dt>Result</dt><dd>MSc in Information Technology, awarded with Second Class Upper Division Honours (GPA 3.43).</dd></div>
+  </dl>
+  <ul class="stack" aria-label="MSc research technology">
+    <li>Python</li><li>CNN</li><li>Mask R-CNN</li><li>YOLO</li><li>Deep learning</li><li>Machine learning</li><li>Multispectral imaging</li><li>IoT</li><li>Cloud</li>
+  </ul>
+</section>
+
+<section class="more" id="more" aria-labelledby="more-title">
+  <header class="project__head">
+    <p class="kicker">Digiratina <span>selected projects</span></p>
+    <h2 class="title title--small" id="more-title">More from Digiratina</h2>
+  </header>
+  <ul class="lines">
+    <li id="customer-blocklist">
+      <div class="lines__name"><h3>Customer Blocklist</h3><p class="sub">Telco customer communication management</p></div>
+      <i class="strand-rule" data-strand="customer-blocklist" aria-hidden="true"></i>
+      <p class="lines__text">A microservices-based solution that lets a leading telco’s customers block, unblock and view blocked communications through configured channels. I developed the APIs for channel configuration, conducted code reviews and managed Scrum events.</p>
+      <ul class="stack" aria-label="Customer Blocklist technology"><li>Java</li><li>Spring Boot</li><li>Angular</li><li>Microservices</li><li>REST APIs</li><li>Agile/Scrum</li></ul>
+    </li>
+    <li id="dtv679">
+      <div class="lines__name"><h3>DTV679</h3><p class="sub">USSD menu service and SMS configuration portal</p></div>
+      <i class="strand-rule" data-strand="dtv679" aria-hidden="true"></i>
+      <p class="lines__text">A USSD menu service and the 679 portal for SMS services, covering Pay-TV account, loan, PIN, package, promo and user management. I configured the SMS flows in the DTV679 dashboard, conducted UATs, and performed release testing in staging and production.</p>
+      <ul class="stack" aria-label="DTV679 technology"><li>Java</li><li>Spring Boot</li><li>REST APIs</li><li>SMS Gateway</li><li>Angular</li><li>JUnit</li></ul>
+    </li>
+    <li id="number-pool">
+      <div class="lines__name"><h3>Number Pool Management System</h3><p class="sub">GSM/CDMA number management platform</p></div>
+      <i class="strand-rule" data-strand="number-pool" aria-hidden="true"></i>
+      <p class="lines__text">A system for GSM and CDMA number search, allocation, generation of new numbers and patterns, and management of every number status. I developed the APIs for number pattern generation and status management.</p>
+      <ul class="stack" aria-label="Number Pool Management System technology"><li>Java</li><li>Spring Boot</li><li>REST APIs</li><li>Postman API testing</li><li>DynamoDB</li><li>MongoDB</li></ul>
+    </li>
+    <li id="document-tracking">
+      <div class="lines__name"><h3>Document Tracking System</h3><p class="sub">Customer on-boarding document management</p></div>
+      <i class="strand-rule" data-strand="document-tracking" aria-hidden="true"></i>
+      <p class="lines__text">A system that tracks the hard-copy documents of customer on-boarding. I developed the APIs for managing application types, locations, roles and user roles, including data migration functionality, and managed Scrum events and the product backlog.</p>
+      <ul class="stack" aria-label="Document Tracking System technology"><li>Java</li><li>Spring Boot</li><li>REST APIs</li><li>Postman API testing</li><li>PostgreSQL</li></ul>
+    </li>
+  </ul>
+</section>
+
+</div>
+
+<!-- ============ What the projects share ============ -->
+<section class="share" id="stack" aria-labelledby="share-title">
+  <header class="project__head">
+    <p class="kicker">Shared technology <span>how these projects connect</span></p>
+    <h2 class="title" id="share-title">Enterprise-scale projects, one core</h2>
+    <p class="lead">A selection of the enterprise-level, highly scalable projects I have worked on. Java runs through all of them, and other technologies tie them to each other. Pick one.</p>
+  </header>
+
+  <div class="fan" data-fan>
+    <table class="fan__table">
+      <caption class="sr">Which projects use which shared technology</caption>
+      <thead>
+        <tr>
+          <th scope="col" class="fan__corner">Project</th>
+          <th scope="col"><button type="button" data-tech="java">Java</button></th>
+          <th scope="col"><button type="button" data-tech="oracle">Oracle and PL/SQL</button></th>
+          <th scope="col"><button type="button" data-tech="aws">AWS</button></th>
+          <th scope="col"><button type="button" data-tech="azure">Azure</button></th>
+          <th scope="col"><button type="button" data-tech="angular">Angular</button></th>
+          <th scope="col"><button type="button" data-tech="react">React</button></th>
+          <th scope="col"><button type="button" data-tech="mongodb">MongoDB</button></th>
+          <th scope="col"><button type="button" data-tech="dynamodb">DynamoDB</button></th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr data-project="pearlyq"><th scope="row"><a href="#pearlyq">PearlyQ</a><i class="lane" data-lane="pearlyq" aria-hidden="true"></i></th><td data-tech="java">yes</td><td></td><td data-tech="aws">yes</td><td></td><td></td><td data-tech="react">yes</td><td></td><td data-tech="dynamodb">yes</td></tr>
+        <tr data-project="television-streaming"><th scope="row"><a href="#television-streaming">Television Streaming</a><i class="lane" data-lane="television-streaming" aria-hidden="true"></i></th><td data-tech="java">yes</td><td data-tech="oracle">yes</td><td></td><td></td><td data-tech="angular">yes</td><td></td><td data-tech="mongodb">yes</td><td></td></tr>
+        <tr data-project="onecrm"><th scope="row"><a href="#onecrm">OneCRM</a><i class="lane" data-lane="onecrm" aria-hidden="true"></i></th><td data-tech="java">yes</td><td data-tech="oracle">yes</td><td></td><td></td><td data-tech="angular">yes</td><td></td><td></td><td></td></tr>
+        <tr data-project="ifs-erp"><th scope="row"><a href="#ifs-erp">IFS ERP</a><i class="lane" data-lane="ifs-erp" aria-hidden="true"></i></th><td data-tech="java">yes</td><td data-tech="oracle">yes</td><td></td><td data-tech="azure">yes</td><td></td><td></td><td></td><td></td></tr>
+        <tr data-project="file-storage-migration"><th scope="row"><a href="#file-storage-migration">File Storage Migration</a><i class="lane" data-lane="file-storage-migration" aria-hidden="true"></i></th><td data-tech="java">yes</td><td data-tech="oracle">yes</td><td></td><td data-tech="azure">yes</td><td></td><td></td><td></td><td></td></tr>
+        <tr data-project="hubbed"><th scope="row"><a href="#hubbed">HUBBED</a><i class="lane" data-lane="hubbed" aria-hidden="true"></i></th><td data-tech="java">yes</td><td></td><td data-tech="aws">yes</td><td></td><td data-tech="angular">yes</td><td></td><td></td><td></td></tr>
+        <tr data-project="data-retention"><th scope="row"><a href="#data-retention">Data Retention</a><i class="lane" data-lane="data-retention" aria-hidden="true"></i></th><td data-tech="java">yes</td><td data-tech="oracle">yes</td><td data-tech="aws">yes</td><td></td><td></td><td></td><td></td><td></td></tr>
+        <tr data-project="customer-blocklist"><th scope="row"><a href="#customer-blocklist">Customer Blocklist</a><i class="lane" data-lane="customer-blocklist" aria-hidden="true"></i></th><td data-tech="java">yes</td><td></td><td></td><td></td><td data-tech="angular">yes</td><td></td><td></td><td></td></tr>
+        <tr data-project="dtv679"><th scope="row"><a href="#dtv679">DTV679</a><i class="lane" data-lane="dtv679" aria-hidden="true"></i></th><td data-tech="java">yes</td><td></td><td></td><td></td><td data-tech="angular">yes</td><td></td><td></td><td></td></tr>
+        <tr data-project="number-pool"><th scope="row"><a href="#number-pool">Number Pool</a><i class="lane" data-lane="number-pool" aria-hidden="true"></i></th><td data-tech="java">yes</td><td></td><td></td><td></td><td></td><td></td><td data-tech="mongodb">yes</td><td data-tech="dynamodb">yes</td></tr>
+        <tr data-project="document-tracking"><th scope="row"><a href="#document-tracking">Document Tracking</a><i class="lane" data-lane="document-tracking" aria-hidden="true"></i></th><td data-tech="java">yes</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+      </tbody>
+    </table>
+    <p class="fan__say" role="status" aria-live="polite">Java: all of these projects.</p>
+  </div>
+</section>
+
+<!-- ============ What I do, and how well ============ -->
+<section class="expertise" id="expertise" aria-labelledby="expertise-title">
+  <header class="project__head">
+    <p class="kicker">Expertise <span>what I bring to a team</span></p>
+    <h2 class="title" id="expertise-title">What I do</h2>
+    <p class="lead">From the first requirement to production support, across the whole stack.</p>
+  </header>
+
+  <ul class="does">
+    <li><h3>Full-stack development</h3><p>Features end to end: Java and Spring Boot services behind Angular and React front ends.</p></li>
+    <li><h3>Solution architecture</h3><p>Solution design from requirement analysis to a production-ready architecture.</p></li>
+    <li><h3>Microservices architecture</h3><p>Secure, scalable RESTful microservices built on clean architecture principles.</p></li>
+    <li><h3>API design and integration</h3><p>REST APIs and integrations with payment-gateway, provisioning and API-gateway services.</p></li>
+    <li><h3>Cloud computing</h3><p>Scalable systems on AWS and Azure, from Lambda, API Gateway and SQS to containers on ECS.</p></li>
+    <li><h3>Database design</h3><p>Schema design, query optimisation and data integrity across Oracle, PostgreSQL, MySQL, MongoDB and DynamoDB.</p></li>
+    <li><h3>AI-driven solutions</h3><p>Machine learning and deep learning applied to real data: Python, CNN, Mask R-CNN and YOLO.</p></li>
+    <li><h3>Front-end development</h3><p>Customer-care views in Angular, and store and back-office apps in React.</p></li>
+    <li><h3>Testing and code quality</h3><p>JUnit and Mockito unit tests, Playwright end-to-end suites, SonarQube quality gates and peer code reviews.</p></li>
+    <li><h3>CI/CD and releases</h3><p>CI/CD pipelines, database change packages, production runbooks and release support.</p></li>
+    <li><h3>Agile development</h3><p>Scrum events, backlog management, functional specifications and user stories.</p></li>
+    <li><h3>Technical leadership</h3><p>Leading backend and integration work, mentoring junior engineers, and working with business analysts, architects and QA.</p></li>
+  </ul>
+
+  <!-- Each skill is a fibre, lit as far as the skill goes. The numbers are the text; the fibres only draw them. -->
+  <section class="skills" id="skills" aria-labelledby="skills-title">
+    <header class="skills__head">
+      <h3 class="title title--sub" id="skills-title">Skills</h3>
+      <p>My proficiency across the technologies and tools I work with.</p>
+    </header>
+    <ul class="gauges">
+      <li style="--p: 85"><span class="gauge__name">Java / Spring Boot</span><span class="gauge__value">85<i>%</i></span><span class="gauge__line" aria-hidden="true"><i></i></span></li>
+      <li style="--p: 90"><span class="gauge__name">Microservices / REST API development</span><span class="gauge__value">90<i>%</i></span><span class="gauge__line" aria-hidden="true"><i></i></span></li>
+      <li style="--p: 85"><span class="gauge__name">Hibernate / JPA</span><span class="gauge__value">85<i>%</i></span><span class="gauge__line" aria-hidden="true"><i></i></span></li>
+      <li style="--p: 85"><span class="gauge__name">JavaScript</span><span class="gauge__value">85<i>%</i></span><span class="gauge__line" aria-hidden="true"><i></i></span></li>
+      <li style="--p: 75"><span class="gauge__name">Angular</span><span class="gauge__value">75<i>%</i></span><span class="gauge__line" aria-hidden="true"><i></i></span></li>
+      <li style="--p: 75"><span class="gauge__name">Python</span><span class="gauge__value">75<i>%</i></span><span class="gauge__line" aria-hidden="true"><i></i></span></li>
+      <li style="--p: 75"><span class="gauge__name">React</span><span class="gauge__value">75<i>%</i></span><span class="gauge__line" aria-hidden="true"><i></i></span></li>
+      <li style="--p: 85"><span class="gauge__name">AWS cloud computing</span><span class="gauge__value">85<i>%</i></span><span class="gauge__line" aria-hidden="true"><i></i></span></li>
+      <li style="--p: 85"><span class="gauge__name">Databases (MySQL / PostgreSQL / NoSQL)</span><span class="gauge__value">85<i>%</i></span><span class="gauge__line" aria-hidden="true"><i></i></span></li>
+      <li style="--p: 75"><span class="gauge__name">Kafka</span><span class="gauge__value">75<i>%</i></span><span class="gauge__line" aria-hidden="true"><i></i></span></li>
+      <li style="--p: 80"><span class="gauge__name">Docker</span><span class="gauge__value">80<i>%</i></span><span class="gauge__line" aria-hidden="true"><i></i></span></li>
+      <li style="--p: 85"><span class="gauge__name">Unit testing (JUnit / Mockito)</span><span class="gauge__value">85<i>%</i></span><span class="gauge__line" aria-hidden="true"><i></i></span></li>
+      <li style="--p: 85"><span class="gauge__name">Postman API testing</span><span class="gauge__value">85<i>%</i></span><span class="gauge__line" aria-hidden="true"><i></i></span></li>
+      <li style="--p: 90"><span class="gauge__name">JIRA and Confluence</span><span class="gauge__value">90<i>%</i></span><span class="gauge__line" aria-hidden="true"><i></i></span></li>
+      <li style="--p: 90"><span class="gauge__name">Git / Bitbucket</span><span class="gauge__value">90<i>%</i></span><span class="gauge__line" aria-hidden="true"><i></i></span></li>
+      <li style="--p: 90"><span class="gauge__name">Agile / Scrum</span><span class="gauge__value">90<i>%</i></span><span class="gauge__line" aria-hidden="true"><i></i></span></li>
+    </ul>
+  </section>
+</section>
+
+<!-- ============ About ============ -->
+<section class="about" id="about" aria-labelledby="about-title">
+  <header class="project__head">
+    <p class="kicker">About <span>Kadawatha, Western Province, Sri Lanka</span></p>
+    <h2 class="title" id="about-title">A full-stack engineer who leads</h2>
+  </header>
+
+  <div class="about__grid">
+    <div class="about__text">
+      <p class="lead">I take a feature from requirement and solution design through development, release and production support: Java and Spring Boot services, Oracle and NoSQL data, AWS and Azure, and Angular and React front ends.</p>
+      <p class="lead lead--next">I work in teams and lead within them. At Tecciance I lead the backend and integration work alongside the client’s business analysts, architects and QA teams, and earlier I ran Scrum events, reviewed code and mentored junior engineers. PearlyQ shows what I can build on my own; my daily work shows what I deliver with a team.</p>
+      <p class="lead lead--next">I keep my skills at the cutting edge, and AI is where I invest most. For my MSc research I wrote plant multispectral image analysis code in Python and used deep-learning models such as CNN, Mask R-CNN and YOLO to detect crop pests early. I bring that into my engineering: cloud-native architectures, scalable services, and AI where it makes a system better.</p>
+      <p class="years"><strong>6+</strong> <span>years of experience</span></p>
+
+      <h3 class="label" id="career-detail">Career</h3>
+      <ol class="career">
+        <li data-splice>
+          <p class="career__when">May 2026 to present</p>
+          <p class="career__where">Tecciance</p>
+          <p class="career__role">Associate Technical Lead</p>
+          <div class="career__more">
+            <p>I joined Tecciance as an Associate Technical Lead, delivering software for one of Sri Lanka’s leading telecommunications providers. I lead backend and integration work on its television streaming platform (Smart TV and VIU mobile apps), from requirement analysis and solution design through development, releases and production support.</p>
+            <p>My work spans Java 17 and Spring Boot microservices, Oracle SQL and PL/SQL, and Angular front ends, integrating with payment-gateway, provisioning and API-gateway services. I have delivered card payments for other-network and international customers, subscription renewals and disconnections, account deletion, transaction history, and the customer-care views that support them.</p>
+            <p>I also write functional specifications and user stories, prepare database change packages and production runbooks, and work closely with the client’s business analysts, architects and QA teams to take features from design to go-live.</p>
+            <p>This role is strengthening my technical leadership, solution design and client-facing delivery skills in a large-scale telecom environment.</p>
+          </div>
+        </li>
+        <li data-splice>
+          <p class="career__when">Oct 2022 to Apr 2026</p>
+          <p class="career__where">IFS</p>
+          <p class="career__role">Software Engineer <span class="up">promoted to</span> Senior Software Engineer</p>
+          <div class="career__more">
+            <p>I joined IFS as a Software Engineer and was subsequently promoted to Senior Software Engineer, contributing to the development and enhancement of the IFS ERP product suite within a global, product-based environment.</p>
+            <p>My work spanned backend engineering, PL/SQL development, cloud-enabled solutions and tooling improvements that support product stability, performance and usability. I collaborated closely with cross-functional teams, including architects, QA, product management and customer-facing teams, to deliver high-quality features and enhancements.</p>
+            <p>In addition to PL/SQL, I gained experience working with Java and .NET components within the platform, contributing to both new functionality and continuous improvement initiatives.</p>
+            <p>This role strengthened my teamwork, problem-solving and technical leadership skills while working within a large-scale enterprise product ecosystem.</p>
+          </div>
+        </li>
+        <li data-splice>
+          <p class="career__when">Jan 2020 to Oct 2022</p>
+          <p class="career__where">Digiratina Technology Solutions</p>
+          <p class="career__role">Associate Software Engineer <span class="up">promoted to</span> Software Engineer</p>
+          <div class="career__more">
+            <p>I began my career at Digiratina Technology Solutions as an Associate Software Engineer and was later promoted to Software Engineer based on performance and continuous improvement. During this time, I developed microservice-based applications using Java and Spring Boot, building secure and scalable RESTful APIs following clean architecture principles. I worked with both SQL (PostgreSQL, MySQL, PL/SQL) and NoSQL (MongoDB, DynamoDB) databases, focusing on schema design, query optimisation and data integrity.</p>
+            <p>I contributed to cloud-based deployments within AWS environments, supporting scalable backend services and participating in CI/CD processes to ensure reliable releases. I actively participated in peer code reviews, improving code quality, maintainability and adherence to engineering standards. I collaborated closely with QA teams to improve test coverage and delivery quality.</p>
+            <p>Alongside development responsibilities, I supported Agile delivery by shadowing the Scrum Master and later assisting in sprint ceremonies and team coordination. I also mentored junior engineers, strengthening my leadership skills while enhancing my expertise in distributed systems and production-ready backend development.</p>
+          </div>
+        </li>
+      </ol>
+
+      <h3 class="label">Education</h3>
+      <ol class="career career--study">
+        <li>
+          <p class="career__when">Jan 2024 to Dec 2025</p>
+          <p class="career__where">Master of Science (MSc) in Information Technology</p>
+          <p class="career__role">Sri Lanka Institute of Information Technology (SLIIT)</p>
+          <div class="career__more">
+            <p>Graduated in March 2026 with Second Class Upper Division Honours (GPA 3.43). Conducted research in artificial intelligence, applying machine learning and deep learning techniques to develop an AI-driven multispectral imaging system for early pest detection using real-world datasets.</p>
+            <p>Most of the work was plant multispectral image analysis code written in Python, using deep-learning models such as CNN, Mask R-CNN and YOLO.</p>
+            <p>Applied artificial intelligence techniques, including machine learning and deep learning, in end-to-end system development, integrating cloud-native architectures and scalable backend services.</p>
+            <p>Designed and implemented end-to-end, full-stack, enterprise-level applications using Angular, Spring Boot, Java and AWS, delivering scalable cloud-native applications with CI/CD integration, microservices architecture and Agile Scrum practices.</p>
+          </div>
+        </li>
+        <li>
+          <p class="career__when">2016 to 2020</p>
+          <p class="career__where">Bachelor of Science (BSc) in Information Technology</p>
+          <p class="career__role">Sri Lanka Institute of Information Technology (SLIIT)</p>
+          <div class="career__more">
+            <p>Awarded Second Class Lower Division Honours (GPA 3.23).</p>
+            <p>Built a strong foundation in software engineering, object-oriented programming, data structures and algorithms, and database systems through a comprehensive, practice-oriented curriculum.</p>
+            <p>Gained hands-on experience in application development, database design, networking fundamentals and enterprise information systems by delivering real-world, team-based software projects.</p>
+          </div>
+        </li>
+        <li>
+          <p class="career__when">2016 to 2017</p>
+          <p class="career__where">Foundation Course in Human Resource Management</p>
+          <p class="career__role">Chartered Institute of Personnel Management (CIPM)</p>
+          <div class="career__more">
+            <p>Developed foundational knowledge in human resource management, including key HR functions, employee relations and organisational practices.</p>
+          </div>
+        </li>
+        <li>
+          <p class="career__when">2015 to 2016</p>
+          <p class="career__where">Diploma in Information Technology</p>
+          <p class="career__role">ESOFT Metro Campus</p>
+          <div class="career__more">
+            <p>Developed strong basic IT and computer literacy skills through practical and theory-based learning.</p>
+          </div>
+        </li>
+      </ol>
+
+      <div class="creds">
+        <div>
+          <h3 class="label">Certification</h3>
+          <ul>
+            <li><strong>IFS Certified Practitioner</strong> IFS Cloud Web Developer.</li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="label">Chess</h3>
+          <ul>
+            <li><strong>FIDE-rated player</strong> Championship wins at district, provincial and all-island level.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <figure class="about__photo">
+      <img src="../photos/about.webp" width="639" height="1200" alt="Charith Banneheka facing the camera with his hands clasped" loading="lazy" decoding="async">
+    </figure>
+  </div>
+</section>
+
+<!-- ============ Contact ============ -->
+<section class="contact" id="contact" aria-labelledby="contact-title">
+  <header class="project__head">
+    <p class="kicker">Contact <span>the strand ends with you</span></p>
+    <h2 class="title" id="contact-title">Open to opportunities worldwide</h2>
+    <p class="lead">I’m excited to explore global opportunities and open to relocating for the right role. If you’re looking for a passionate Associate Technical Lead who enjoys building scalable, reliable solutions, I’d be glad to connect and see how we can work together.</p>
+  </header>
+
+  <div class="contact__grid">
+    <ul class="reach">
+      <li><span>Email</span><a href="mailto:banneheka.cp@gmail.com">banneheka.cp@gmail.com</a></li>
+      <li><span>Phone</span><a href="tel:+94714243621">+94 71 424 3621</a></li>
+      <li><span>Location</span><b>Kadawatha, Western Province, Sri Lanka</b></li>
+      <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/charith-banneheka" rel="noopener">linkedin.com/in/<wbr>charith-banneheka</a></li>
+      <li><span>GitHub</span><a href="https://github.com/CharithTechTinkerer" rel="noopener">github.com/<wbr>CharithTechTinkerer</a></li>
+      <li><span>CV</span><a class="pill" href="https://drive.google.com/uc?export=download&amp;id=1KUvxHvIKUYxgDwvwMqO6Xz2FIJYKKGOx">Download CV</a></li>
+    </ul>
+
+    <form class="form" id="contact-form" novalidate>
+      <p class="form__hello">Have a question or want to say hello? I’d be glad to hear from you.</p>
+      <label>Name <input type="text" name="from_name" autocomplete="name" required></label>
+      <label>Email <input type="email" name="from_email" autocomplete="email" required></label>
+      <label>Subject <input type="text" name="subject" required></label>
+      <label>Message <textarea name="message" rows="5" required></textarea></label>
+      <div class="form__foot">
+        <button class="send" type="submit"><span>Send message</span><i data-rope-end aria-hidden="true"></i></button>
+        <p class="form__status" role="status" aria-live="polite"></p>
+      </div>
+      <p class="form__fallback">If sending fails, write to <a href="mailto:banneheka.cp@gmail.com">banneheka.cp@gmail.com</a>.</p>
+    </form>
+  </div>
+
+  <footer class="foot">
+    <p>Charith Banneheka · Associate Technical Lead</p>
+    <p><a href="#top">Back to the top <span aria-hidden="true">↑</span></a></p>
+  </footer>
+</section>
+
+</main>
+</body>
+</html>
