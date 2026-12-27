@@ -4,6 +4,7 @@ import { initMenu } from './menu.js';
 import { initReveals } from './reveals.js';
 import { initShare } from './share.js';
 import { initRace } from './race.js';
+import { initFlow } from './flow.js';
 import { initContact } from './contact.js';
 import { initRing } from './ring.js';
 
@@ -19,6 +20,7 @@ const guard = (what, start) => { try { return start(); } catch (error) { note(wh
 guard('menu', () => initMenu());
 guard('share', () => initShare((ids) => strands && strands.setLit(ids)));
 guard('race', () => initRace({ still }));
+guard('flow', () => initFlow({ still }));
 guard('contact', () => initContact());
 guard('ring', () => initRing());
 

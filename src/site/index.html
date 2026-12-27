@@ -127,15 +127,132 @@
     <div class="project__intro">
       <p class="sub">E-commerce and business management platform</p>
       <p class="lead">An online store and the business management system behind it, built as one platform and designed specifically for PearlyQ, a handmade luxury bag brand. Live at <a href="https://pearlyqdesigns.com" rel="noopener">pearlyqdesigns.com</a>.</p>
+      <p class="lead lead--next">Most pieces exist only once, but they sell in four places: the website, partner shops, market stalls and wholesale. One platform keeps one stock and one profit across all four, so the same bag is never sold twice.</p>
     </div>
   </header>
 
   <dl class="facts facts--four">
-    <div><dt>Problem</dt><dd>The brand needed one platform to sell online and to run the business behind the store: catalogue, stock per colour, card and buy-now-pay-later payments, vendor consignments, stall sales and profit reports.</dd></div>
-    <div><dt>Role</dt><dd>Solution architect and sole full-stack developer. I designed and built the whole platform: three Spring Boot services and two React apps.</dd></div>
-    <div><dt>Result</dt><dd>Live at pearlyqdesigns.com. Transactional stock holds prevent overselling under concurrent checkouts, and failed emails are retried through SQS.</dd></div>
+    <div><dt>Problem</dt><dd>The same handmade pieces sell in four places, each with its own prices, payments and returns. Stock, money and profit have to be right in all of them, often from a phone at a market stall.</dd></div>
+    <div><dt>Role</dt><dd>Solution architect and sole full-stack developer. I designed the architecture, built three Spring Boot services and two React apps, and took them to production: cloud setup, security, monitoring and releases. Built with the assistance of AI.</dd></div>
+    <div><dt>Result</dt><dd>Live since November 2026. In a load test, ten buyers went for the last bag at the same moment and exactly one got it. New versions go live without downtime.</dd></div>
     <div><dt>Testing</dt><dd>Backed by a Playwright end-to-end suite: 1,200+ tests covering all 225 API endpoints, across the store and the business management system.</dd></div>
   </dl>
+
+  <!-- The solution diagram: one order followed through the platform in six steps.
+       The boxes are HTML and the lines SVG, both placed in the units of one sheet, 1240 wide and from 12 to 584 down.
+       Without scripts everything is lit and the button stays hidden. -->
+  <div class="flow" data-flow>
+    <header class="flow__head">
+      <div class="flow__words">
+        <h3 class="flow__title">One order, six steps</h3>
+        <p class="flow__hint" hidden>Place an order and follow it through the platform.</p>
+        <p class="flow__now" role="status" aria-live="polite" hidden></p>
+      </div>
+      <button class="send flow__go" type="button" data-flow-go hidden>Place an order</button>
+    </header>
+
+    <div class="flow__map" role="img" aria-label="Solution diagram of PearlyQ. The online store, the business management system and the payment providers reach three Java services through API Gateway. The store service holds stock in the BMS service, and a queue passes messages to the notification service, which sends emails and WhatsApp alerts. The data is in DynamoDB, and a Lambda keeps the history of every change.">
+      <svg class="flow__lines" viewBox="0 12 1240 572" aria-hidden="true" focusable="false">
+        <!-- Two thin lines that stay quiet until a step uses them. -->
+        <path class="flow__thin" d="M740 315H830"/>
+        <path class="flow__thin" d="M1010 115H1080"/>
+        <!-- The path of an order: a soft halo under a bright core. -->
+        <g class="flow__halo"><path d="M250 315H480"/><path d="M610 270V160"/><path d="M250 535H346Q358 535 358 523V327"/><path d="M610 360V490"/><path d="M740 535H785M785 535Q785 510 797 510H830M785 535Q785 560 797 560H830"/><path d="M250 115H480"/><path d="M740 115H830"/></g>
+        <g class="flow__core"><path d="M250 315H480"/><path d="M610 270V160"/><path d="M250 535H346Q358 535 358 523V327"/><path d="M610 360V490"/><path d="M740 535H785M785 535Q785 510 797 510H830M785 535Q785 560 797 560H830"/><path d="M250 115H480"/><path d="M740 115H830"/></g>
+        <!-- One lit copy of the lines of each step, drawn in the order of data-seq.
+             data-parts names the boxes a line lights and how far along it each one is, from 0 to 1. -->
+        <path class="flow__run" pathLength="100" data-step="1" data-seq="1" data-parts="store:0 door:.3 store-service:1" d="M250 315H480"/>
+        <path class="flow__run" pathLength="100" data-step="2" data-seq="1" data-parts="store-service:0 bms-service:1" d="M610 270V160"/>
+        <path class="flow__run" pathLength="100" data-step="2" data-seq="2" data-parts="dynamodb:1" d="M740 115H830"/>
+        <path class="flow__run" pathLength="100" data-step="3" data-seq="1" data-parts="payments:0 door:.16 store-service:1" d="M250 535H346Q358 535 358 523V315H480"/>
+        <path class="flow__run" pathLength="100" data-step="4" data-seq="1" data-parts="store-service:0 queue:.36 notification:1" d="M610 360V490"/>
+        <path class="flow__run" pathLength="100" data-step="4" data-seq="2" data-parts="ses:1" d="M740 535H785Q785 510 797 510H830"/>
+        <path class="flow__run" pathLength="100" data-step="4" data-seq="2" data-parts="whatsapp:1" d="M740 535H785Q785 560 797 560H830"/>
+        <path class="flow__run" pathLength="100" data-step="5" data-seq="1" data-parts="bms:0 door:.3 bms-service:1" d="M250 115H480"/>
+        <path class="flow__run" pathLength="100" data-step="5" data-seq="2" data-parts="dynamodb:1" d="M740 115H830"/>
+        <path class="flow__run" pathLength="100" data-step="5" data-seq="3" data-parts="lambda:1" d="M1010 115H1080"/>
+        <path class="flow__run" pathLength="100" data-step="6" data-seq="1" data-parts="dynamodb:0 bms-service:1" d="M830 115H740"/>
+      </svg>
+
+      <p class="flow__label" style="--x:20">People and partners</p>
+      <p class="flow__label flow__label--mid" style="--x:358">Front door</p>
+      <p class="flow__label" style="--x:480">Java 21, Spring Boot</p>
+      <p class="flow__label" style="--x:830">Data and messages</p>
+
+      <div class="flow__box" data-part="bms" style="--x:20;--y:70;--w:230;--h:90"><b>BMS</b><span>business management system</span><span>React · for the team</span></div>
+      <div class="flow__box" data-part="store" style="--x:20;--y:270;--w:230;--h:90"><b>Online store</b><span>pearlyqdesigns.com</span><span>React · for customers</span></div>
+      <div class="flow__box" data-part="payments" style="--x:20;--y:490;--w:230;--h:90"><b>OnePay and Koko</b><span>card and pay-later payments</span></div>
+      <div class="flow__box flow__box--door" data-part="door" style="--x:320;--y:70;--w:76;--h:510"><b>API Gateway</b></div>
+      <div class="flow__box" data-part="bms-service" style="--x:480;--y:70;--w:260;--h:90"><b>BMS service</b><span>stock, sales, costs, reports</span></div>
+      <div class="flow__box" data-part="store-service" style="--x:480;--y:270;--w:260;--h:90"><b>Store service</b><span>catalogue, checkout, payments</span></div>
+      <div class="flow__box" data-part="queue" style="--x:545;--y:407;--w:130;--h:38"><b>SQS queue</b></div>
+      <div class="flow__box" data-part="notification" style="--x:480;--y:490;--w:260;--h:90"><b>Notification service</b><span>order emails, team alerts</span></div>
+      <div class="flow__box" data-part="dynamodb" style="--x:830;--y:70;--w:180;--h:290"><b>DynamoDB</b><span>products, stock,</span><span>orders, sales, costs</span></div>
+      <div class="flow__box" data-part="ses" style="--x:830;--y:490;--w:180;--h:40"><b>SES email</b></div>
+      <div class="flow__box" data-part="whatsapp" style="--x:830;--y:540;--w:180;--h:40"><b>WhatsApp</b></div>
+      <div class="flow__box" data-part="lambda" style="--x:1080;--y:70;--w:140;--h:90"><b>Lambda</b><span>history of</span><span>every change</span></div>
+
+      <div class="flow__around" style="--x:1080;--y:274">
+        <p>Around it</p>
+        <ul>
+          <li><b>S3 and CloudFront</b><span>photos</span></li>
+          <li><b>Google</b><span>sign-in</span></li>
+          <li><b>Cloudflare</b><span>human check</span></li>
+          <li><b>CloudWatch</b><span>alarms</span></li>
+          <li><b>Amplify, Railway</b><span>hosting</span></li>
+        </ul>
+      </div>
+
+      <!-- Arrowheads and step numbers sit above the boxes. data-steps: the steps an arrowhead belongs to. -->
+      <svg class="flow__marks" viewBox="0 12 1240 572" aria-hidden="true" focusable="false">
+        <path class="flow__tip" data-steps="1 3" d="M479 315l-9-5v10z"/>
+        <path class="flow__tip" data-steps="2" d="M610 162l-5 9h10z"/>
+        <path class="flow__tip" data-steps="3" d="M319 535l-9-5v10z"/>
+        <path class="flow__tip" data-steps="3" d="M358 326l-5 9h10z"/>
+        <path class="flow__tip" data-steps="4" d="M610 406l-5-9h10z"/>
+        <path class="flow__tip" data-steps="4" d="M610 489l-5-9h10z"/>
+        <path class="flow__tip" data-steps="4" d="M829 510l-9-5v10z"/>
+        <path class="flow__tip" data-steps="4" d="M829 560l-9-5v10z"/>
+        <path class="flow__tip" data-steps="5" d="M479 115l-9-5v10z"/>
+        <path class="flow__tip" data-steps="6" d="M741 115l9-5v10z"/>
+        <g class="flow__dot" data-step="1"><circle cx="278" cy="315" r="13"/><text x="278" y="320" font-size="14">1</text></g>
+        <g class="flow__dot" data-step="2"><circle cx="610" cy="218" r="13"/><text x="610" y="223" font-size="14">2</text></g>
+        <g class="flow__dot" data-step="3"><circle cx="278" cy="535" r="13"/><text x="278" y="540" font-size="14">3</text></g>
+        <g class="flow__dot" data-step="4"><circle cx="610" cy="381" r="13"/><text x="610" y="386" font-size="14">4</text></g>
+        <g class="flow__dot" data-step="5"><circle cx="278" cy="115" r="13"/><text x="278" y="120" font-size="14">5</text></g>
+        <g class="flow__dot" data-step="6"><circle cx="790" cy="115" r="13"/><text x="790" y="120" font-size="14">6</text></g>
+      </svg>
+    </div>
+
+    <!-- The six steps. On a narrow window they are the whole diagram: each lists its parts in the order the order reaches them. -->
+    <ol class="flow__steps" role="list">
+      <li class="flow__step" data-step="1">
+        <button type="button"><i aria-hidden="true">1</i><strong>Checkout</strong><span>The shop sends the order. It carries its own id, so a double tap never makes two orders.</span></button>
+        <ul class="flow__chain"><li><span>Online store</span></li><li><span>API Gateway</span></li><li><span>Store service</span></li></ul>
+      </li>
+      <li class="flow__step" data-step="2">
+        <button type="button"><i aria-hidden="true">2</i><strong>Hold the bag</strong><span>One database transaction holds the piece, so nobody else can buy it.</span></button>
+        <ul class="flow__chain"><li><span>Store service</span></li><li><span>BMS service</span></li><li><span>DynamoDB</span></li></ul>
+      </li>
+      <li class="flow__step" data-step="3">
+        <button type="button"><i aria-hidden="true">3</i><strong>Pay</strong><span>Every payment message is verified before the order counts as paid. Not paid in time? Back on sale.</span></button>
+        <ul class="flow__chain"><li><span>OnePay and Koko</span></li><li><span>API Gateway</span></li><li><span>Store service</span></li></ul>
+      </li>
+      <li class="flow__step" data-step="4">
+        <button type="button"><i aria-hidden="true">4</i><strong>Tell everyone</strong><span>Emails and WhatsApp alerts go through a queue. A failed one is retried, then raises an alarm.</span></button>
+        <ul class="flow__chain"><li><span>Store service</span></li><li><span>SQS queue</span></li><li><span>Notification service</span></li><li><span>SES email</span><span>WhatsApp</span></li></ul>
+      </li>
+      <li class="flow__step" data-step="5">
+        <button type="button"><i aria-hidden="true">5</i><strong>Pack and send</strong><span>The team moves the order along in the BMS. Every change is recorded: who, when and what.</span></button>
+        <ul class="flow__chain"><li><span>BMS</span></li><li><span>API Gateway</span></li><li><span>BMS service</span></li><li><span>DynamoDB</span></li><li><span>Lambda</span></li></ul>
+      </li>
+      <li class="flow__step" data-step="6">
+        <button type="button"><i aria-hidden="true">6</i><strong>One profit</strong><span>The sale joins partner shops, stalls and wholesale in one report, after every cost.</span></button>
+        <ul class="flow__chain"><li><span>DynamoDB</span></li><li><span>BMS service</span></li></ul>
+      </li>
+    </ol>
+    <p class="flow__also"><span>Around it</span> S3 and CloudFront (photos), Google (sign-in), Cloudflare (human check), CloudWatch (alarms), Amplify and Railway (hosting).</p>
+  </div>
 
   <!-- One strand goes in, 225 fibres come out: one per API endpoint, carrying one pulse per end-to-end test. -->
   <figure class="burst" aria-labelledby="burst-caption">
@@ -163,7 +280,7 @@
   </div>
 
   <ul class="stack" aria-label="PearlyQ technology">
-    <li>Java 21</li><li>Spring Boot</li><li>React</li><li>DynamoDB</li><li>API Gateway</li><li>SQS</li><li>SES</li><li>S3</li><li>CloudFront</li><li>Lambda</li><li>Docker</li><li>Playwright</li>
+    <li>Java 21</li><li>Spring Boot</li><li>React</li><li>Tailwind CSS</li><li>DynamoDB</li><li>API Gateway</li><li>SQS</li><li>SES</li><li>S3</li><li>CloudFront</li><li>Lambda</li><li>CloudWatch</li><li>Docker</li><li>Playwright</li><li>k6</li>
   </ul>
   <p class="visit"><a href="https://pearlyqdesigns.com" rel="noopener">Visit pearlyqdesigns.com <span aria-hidden="true">↗</span></a></p>
 </section>

@@ -1,7 +1,7 @@
 // Text arrives as it is reached, and the PearlyQ fan opens as it scrolls into view.
 // Uses GSAP when the CDN delivered it; without it everything is simply shown.
 
-const SOFT = '.kicker, .sub, .lead, .facts > div, .stack, .visit, .race, .lines > li, .fan, .burst__numbers, .years, .label, .does li, .skills__head p, .gauges li, .career li, .creds li, .about__photo, .reach li, .form';
+const SOFT = '.kicker, .sub, .lead, .facts > div, .stack, .visit, .race, .flow, .lines > li, .fan, .burst__numbers, .years, .label, .does li, .skills__head p, .gauges li, .career li, .creds li, .about__photo, .reach li, .form';
 
 export function initReveals({ still, burst }) {
   const { gsap, ScrollTrigger, SplitText } = window;

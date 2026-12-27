@@ -133,6 +133,7 @@ main { position: relative; z-index: 2; }
 .project__intro { margin-top: clamp(1rem, 2.4vh, 1.625rem); }
 .project__intro .lead { margin-top: 0; }
 .project__intro .sub + .lead { margin-top: .625rem; }
+.project__intro .lead + .lead--next { margin-top: .875rem; }
 
 /* On a wide window a section opens across the whole width: the title on the left, what it is on the right. */
 @media (min-width: 1081px) {
@@ -182,7 +183,7 @@ html:not(.has-strands) main > :not(.stage)::before { content: ""; position: abso
 html:not(.has-strands) .burst__field { background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 400' preserveAspectRatio='none' fill='none' stroke='%23F3D58A' stroke-width='1' vector-effect='non-scaling-stroke'%3E%3Cpath d='M0 200H260' stroke='%23FFF6E8' stroke-opacity='.9' stroke-width='1.6'/%3E%3Cpath d='M260 200C541 189.7 778 93.4 1000 28.0' stroke-opacity='0.16'/%3E%3Cpath d='M260 200C541 190.1 778 97.4 1000 34.5' stroke-opacity='0.31'/%3E%3Cpath d='M260 200C541 190.5 778 101.4 1000 41.0' stroke-opacity='0.25'/%3E%3Cpath d='M260 200C541 190.8 778 105.4 1000 47.5' stroke-opacity='0.18'/%3E%3Cpath d='M260 200C541 191.2 778 109.5 1000 54.0' stroke-opacity='0.34'/%3E%3Cpath d='M260 200C541 191.6 778 113.5 1000 60.5' stroke-opacity='0.27'/%3E%3Cpath d='M260 200C541 192.0 778 117.5 1000 66.9' stroke-opacity='0.20'/%3E%3Cpath d='M260 200C541 192.4 778 121.5 1000 73.4' stroke-opacity='0.36'/%3E%3Cpath d='M260 200C541 192.8 778 125.6 1000 79.9' stroke-opacity='0.29'/%3E%3Cpath d='M260 200C541 193.2 778 129.6 1000 86.4' stroke-opacity='0.23'/%3E%3Cpath d='M260 200C541 193.6 778 133.6 1000 92.9' stroke-opacity='0.16'/%3E%3Cpath d='M260 200C541 194.0 778 137.6 1000 99.4' stroke-opacity='0.31'/%3E%3Cpath d='M260 200C541 194.4 778 141.6 1000 105.9' stroke-opacity='0.25'/%3E%3Cpath d='M260 200C541 194.7 778 145.7 1000 112.4' stroke-opacity='0.18'/%3E%3Cpath d='M260 200C541 195.1 778 149.7 1000 118.9' stroke-opacity='0.34'/%3E%3Cpath d='M260 200C541 195.5 778 153.7 1000 125.4' stroke-opacity='0.27'/%3E%3Cpath d='M260 200C541 195.9 778 157.7 1000 131.8' stroke-opacity='0.20'/%3E%3Cpath d='M260 200C541 196.3 778 161.8 1000 138.3' stroke-opacity='0.36'/%3E%3Cpath d='M260 200C541 196.7 778 165.8 1000 144.8' stroke-opacity='0.29'/%3E%3Cpath d='M260 200C541 197.1 778 169.8 1000 151.3' stroke-opacity='0.23'/%3E%3Cpath d='M260 200C541 197.5 778 173.8 1000 157.8' stroke-opacity='0.16'/%3E%3Cpath d='M260 200C541 197.9 778 177.9 1000 164.3' stroke-opacity='0.31'/%3E%3Cpath d='M260 200C541 198.2 778 181.9 1000 170.8' stroke-opacity='0.25'/%3E%3Cpath d='M260 200C541 198.6 778 185.9 1000 177.3' stroke-opacity='0.18'/%3E%3Cpath d='M260 200C541 199.0 778 189.9 1000 183.8' stroke-opacity='0.34'/%3E%3Cpath d='M260 200C541 199.4 778 194.0 1000 190.3' stroke-opacity='0.27'/%3E%3Cpath d='M260 200C541 199.8 778 198.0 1000 196.8' stroke-opacity='0.20'/%3E%3Cpath d='M260 200C541 200.2 778 202.0 1000 203.2' stroke-opacity='0.36'/%3E%3Cpath d='M260 200C541 200.6 778 206.0 1000 209.7' stroke-opacity='0.29'/%3E%3Cpath d='M260 200C541 201.0 778 210.1 1000 216.2' stroke-opacity='0.23'/%3E%3Cpath d='M260 200C541 201.4 778 214.1 1000 222.7' stroke-opacity='0.16'/%3E%3Cpath d='M260 200C541 201.8 778 218.1 1000 229.2' stroke-opacity='0.31'/%3E%3Cpath d='M260 200C541 202.1 778 222.1 1000 235.7' stroke-opacity='0.25'/%3E%3Cpath d='M260 200C541 202.5 778 226.2 1000 242.2' stroke-opacity='0.18'/%3E%3Cpath d='M260 200C541 202.9 778 230.2 1000 248.7' stroke-opacity='0.34'/%3E%3Cpath d='M260 200C541 203.3 778 234.2 1000 255.2' stroke-opacity='0.27'/%3E%3Cpath d='M260 200C541 203.7 778 238.2 1000 261.7' stroke-opacity='0.20'/%3E%3Cpath d='M260 200C541 204.1 778 242.3 1000 268.2' stroke-opacity='0.36'/%3E%3Cpath d='M260 200C541 204.5 778 246.3 1000 274.6' stroke-opacity='0.29'/%3E%3Cpath d='M260 200C541 204.9 778 250.3 1000 281.1' stroke-opacity='0.23'/%3E%3Cpath d='M260 200C541 205.3 778 254.3 1000 287.6' stroke-opacity='0.16'/%3E%3Cpath d='M260 200C541 205.6 778 258.4 1000 294.1' stroke-opacity='0.31'/%3E%3Cpath d='M260 200C541 206.0 778 262.4 1000 300.6' stroke-opacity='0.25'/%3E%3Cpath d='M260 200C541 206.4 778 266.4 1000 307.1' stroke-opacity='0.18'/%3E%3Cpath d='M260 200C541 206.8 778 270.4 1000 313.6' stroke-opacity='0.34'/%3E%3Cpath d='M260 200C541 207.2 778 274.4 1000 320.1' stroke-opacity='0.27'/%3E%3Cpath d='M260 200C541 207.6 778 278.5 1000 326.6' stroke-opacity='0.20'/%3E%3Cpath d='M260 200C541 208.0 778 282.5 1000 333.1' stroke-opacity='0.36'/%3E%3Cpath d='M260 200C541 208.4 778 286.5 1000 339.5' stroke-opacity='0.29'/%3E%3Cpath d='M260 200C541 208.8 778 290.5 1000 346.0' stroke-opacity='0.23'/%3E%3Cpath d='M260 200C541 209.2 778 294.6 1000 352.5' stroke-opacity='0.16'/%3E%3Cpath d='M260 200C541 209.5 778 298.6 1000 359.0' stroke-opacity='0.31'/%3E%3Cpath d='M260 200C541 209.9 778 302.6 1000 365.5' stroke-opacity='0.25'/%3E%3Cpath d='M260 200C541 210.3 778 306.6 1000 372.0' stroke-opacity='0.18'/%3E%3Ccircle cx='260' cy='200' r='4' fill='%23FFF6E8' stroke='none'/%3E%3C/svg%3E") center / 100% 100% no-repeat; }
 
 .race { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(1.5rem, 4vw, 4rem); align-items: center; margin-top: clamp(3.5rem, 9vh, 6.25rem); padding: clamp(1.375rem, 3vw, 2.25rem) 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
-.race__title { font: 560 clamp(1.5rem, 2.5vw, 2.125rem)/1.05 var(--sans); letter-spacing: -.025em; color: var(--ink); }
+.race__title, .flow__title { font: 560 clamp(1.5rem, 2.5vw, 2.125rem)/1.05 var(--sans); letter-spacing: -.025em; color: var(--ink); }
 .race__text p { margin-top: .75rem; max-width: 30em; }
 .race__status { min-height: 1.6em; font: 400 .8125rem/1.5 var(--mono); color: var(--gold-hi); }
 .race__status[data-state="held"] { color: var(--held); }
@@ -196,6 +197,93 @@ html:not(.has-strands) .burst__field { background: url("data:image/svg+xml,%3Csv
 .race__buyer kbd { padding: 2px .375rem; border: 1px solid var(--line); border-radius: .25rem; font: inherit; font-size: .6875rem; color: var(--muted); }
 .race__piece { position: absolute; right: 0; top: 50%; z-index: 2; transform: translateY(-50%); padding: .8125rem 1rem .875rem; border: 1px solid var(--gold); border-radius: .375rem; background: var(--bg); font: 400 .8125rem/1 var(--mono); color: var(--gold-hi); transition: border-color .25s, color .25s, box-shadow .25s; }
 .race__piece[data-state="held"] { border-color: var(--held); color: var(--held); box-shadow: 0 0 1.625rem rgba(111, 227, 165, .28); }
+
+/* ---------- PearlyQ: one order, six steps ---------- */
+/* The drawing keeps the sheet it was drawn on: 1240 units wide, from 12 to 584 down. One --u is one of those units,
+   so the boxes (HTML) and the lines (SVG) share their positions at any width, and every line ends at its box. */
+.flow { margin-top: clamp(3.5rem, 9vh, 6.25rem); scroll-margin-top: .25rem; }
+.flow__head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1.25rem 2rem; }
+.flow__words { display: grid; flex: 1 1 20rem; max-width: 38em; }
+.flow__hint, .flow__now { grid-area: 2 / 1; margin-top: .75rem; }
+.flow__now { color: var(--ink); }
+.flow__now i { display: inline-block; width: 1.375rem; margin-right: .5rem; border-radius: 50%; background: var(--gold-hi); font: 600 .75rem/1.375rem var(--mono); color: #0B0A08; text-align: center; vertical-align: .09em; }
+.flow__now b { margin-right: .375em; font-weight: 560; color: var(--gold-hi); }
+.flow__go { flex: none; touch-action: manipulation; }
+.flow__go[hidden] { display: none; }
+.flow .flow__go[aria-disabled="true"] { border-color: rgba(217, 180, 91, .45); background: none; color: var(--gold); cursor: default; }
+
+.flow__map { --u: calc(100cqw / 1240); position: relative; container-type: inline-size; aspect-ratio: 1240 / 572; margin-top: clamp(1.25rem, 3.5vh, 2rem); }
+.flow__lines, .flow__marks { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
+.flow__marks { z-index: 2; }
+.flow__label, .flow__box, .flow__around { position: absolute; left: calc(var(--x) / 1240 * 100%); top: calc((var(--y) - 12) / 572 * 100%); }
+.flow__label { --y: 22; font: 400 max(.6875rem, calc(13 * var(--u)))/1 var(--mono); color: var(--gold); white-space: nowrap; }
+.flow__label--mid { transform: translateX(-50%); }
+.flow__box { z-index: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; width: calc(var(--w) / 1240 * 100%); height: calc(var(--h) / 572 * 100%); border: 1px solid rgba(245, 243, 238, .24); border-radius: calc(10 * var(--u)); background: #0D0E11; text-align: center; white-space: nowrap; transition: border-color .3s, background-color .3s; }
+.flow__box b { font: 560 max(.8125rem, calc(18 * var(--u)))/1.2 var(--sans); letter-spacing: -.011em; color: var(--ink); transition: color .3s; }
+.flow__box span { font: 400 max(.6875rem, calc(13.5 * var(--u)))/1.34 var(--sans); color: var(--muted); }
+.flow__box b + span { margin-top: calc(2 * var(--u)); }
+/* The front door lets the lines that pass behind it show through. Its name reads upwards, between two of them. */
+.flow__box--door { background: rgba(13, 14, 17, .72); }
+.flow__box--door b { position: absolute; left: 50%; top: 27.8%; transform: translate(-50%, -50%) rotate(-90deg); }
+.flow__around p { font: 400 max(.6875rem, calc(13 * var(--u)))/1 var(--mono); color: var(--gold); }
+.flow__around ul { display: grid; gap: calc(17 * var(--u)); margin-top: calc(14 * var(--u)); white-space: nowrap; }
+.flow__around b, .flow__around span { display: block; }
+.flow__around b { font: 500 max(.71875rem, calc(14.5 * var(--u)))/1.25 var(--sans); color: var(--ink); }
+.flow__around span { font: 400 max(.6875rem, calc(13.5 * var(--u)))/1.34 var(--sans); color: var(--muted); }
+
+/* The path of an order is a gold trace like those of the home screen: a soft halo under a thin bright core. */
+.flow__thin, .flow__halo, .flow__core, .flow__run { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.flow__thin { stroke: var(--gold-deep); stroke-opacity: .55; stroke-width: 1.5; }
+.flow__halo { stroke: var(--gold); stroke-opacity: .16; stroke-width: 9; transition: stroke-opacity .5s; }
+.flow__core { stroke: var(--gold-hi); stroke-width: 2; transition: stroke .5s; }
+.flow__tip { fill: var(--gold-hi); transition: fill .3s; }
+.flow__dot circle { fill: var(--gold); stroke: var(--bg); stroke-width: 2; transition: fill .3s; }
+.flow__dot text { font-family: var(--mono); font-weight: 600; fill: #0B0A08; text-anchor: middle; }
+/* With scripts running the path rests in quiet gold. A step lights its own part; the end of an order lights it all. */
+.flow.is-quiet .flow__halo { stroke-opacity: 0; }
+.flow.is-quiet .flow__core { stroke: var(--gold-deep); }
+.flow.is-quiet .flow__tip { fill: var(--gold-deep); }
+.flow__run { stroke: #FFF6E8; stroke-width: 2.4; stroke-dasharray: 100 100; stroke-dashoffset: 100; visibility: hidden; }
+.flow__run--halo { stroke: var(--gold-hi); stroke-opacity: .22; stroke-width: 9; }
+.flow__run--head { stroke: #FFF; stroke-width: 3.4; }
+.flow__run.is-on { visibility: visible; }
+.flow .flow__tip.is-on, .flow .flow__dot.is-on circle { fill: #FFF6E8; }
+.flow__box.is-on, .flow.is-glow .flow__box { border-color: var(--gold-hi); }
+.flow__box.is-on { background-color: #17140C; }
+.flow__box--door.is-on { background-color: rgba(34, 28, 14, .8); }
+.flow__box.is-on b { color: #FFF6E8; }
+.flow.is-glow .flow__halo { stroke-opacity: .28; }
+.flow.is-glow .flow__core { stroke: #FFF6E8; }
+.flow.is-glow .flow__tip, .flow.is-glow .flow__dot circle { fill: #FFF6E8; }
+
+/* The six steps, as buttons: each lights only its own part of the path. */
+.flow__steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1.5rem, 4vh, 2.25rem) clamp(1.5rem, 3.4vw, 3.25rem); margin-top: clamp(1.5rem, 4vh, 2.25rem); padding-top: clamp(1.5rem, 4vh, 2.25rem); border-top: 1px solid var(--line); }
+.flow__step button { display: grid; grid-template-columns: 1.625rem minmax(0, 1fr); column-gap: .875rem; width: 100%; text-align: left; touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
+.flow:not(.is-live) .flow__step button { cursor: default; }
+.flow__step i { grid-row: 1 / span 2; height: 1.625rem; border-radius: 50%; background: var(--gold); font: 600 .875rem/1.625rem var(--mono); color: #0B0A08; text-align: center; transition: background-color .3s, box-shadow .3s; }
+.flow__step strong { display: flex; align-items: center; min-height: 1.625rem; font: 560 1.0625rem/1.25 var(--sans); letter-spacing: -.011em; color: var(--ink); transition: color .3s; }
+.flow__step button > span { grid-column: 2; margin-top: .25rem; font-size: .875rem; line-height: 1.45; color: var(--text); text-wrap: pretty; transition: color .3s; }
+.flow__step.is-on i, .flow.is-glow .flow__step i { background: #FFF6E8; box-shadow: 0 0 0 .25rem rgba(243, 213, 138, .2); }
+.flow__step.is-on strong { color: var(--gold-hi); }
+.flow__step.is-on button > span { color: var(--ink); }
+
+/* The parts of a step as small boxes joined by arrows, and what stands around the platform as one line. Both belong to the narrow layout. */
+.flow__chain { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 0; margin: .875rem 0 0 2.5rem; }
+.flow__chain li { display: flex; align-items: center; gap: .3125rem; }
+.flow__chain li + li::before { content: ""; flex: none; width: 1.375rem; height: .625rem; margin: 0 .25rem; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 10'%3E%3Cpath d='M1 5H14' fill='none' stroke='%23D9B45B' stroke-width='1.5' stroke-linecap='round'/%3E%3Cpath d='M21 5l-9-5v10z' fill='%23D9B45B'/%3E%3C/svg%3E") center / contain no-repeat; }
+.flow__chain span { padding: .375rem .625rem .4375rem; border: 1px solid rgba(245, 243, 238, .24); border-radius: .5rem; background: #0D0E11; font: 500 .8125rem/1.1 var(--sans); color: var(--ink); white-space: nowrap; transition: border-color .3s, background-color .3s, color .3s; }
+.flow__chain span.is-on { border-color: var(--gold-hi); background-color: #17140C; color: #FFF6E8; }
+.flow__also { margin-top: 1.875rem; font-size: .9375rem; line-height: 1.55; }
+.flow__also span { display: block; margin-bottom: .375rem; font: 400 .8125rem/1.4 var(--mono); letter-spacing: .02em; color: var(--gold); }
+@keyframes flow-drop { from { top: .8125rem; } to { top: calc(100% - 2.6875rem); } }
+
+@media (min-width: 1081px) {
+  /* While an order runs, the words of the step it has reached stand in for the opening line, in view with the drawing. */
+  .flow__hint, .flow__now { min-height: 3.2em; }
+  .flow.is-running .flow__hint { visibility: hidden; }
+  .flow__chain { display: none; }
+  .flow__also { position: absolute; width: 1px; height: 1px; margin: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+}
 
 .visit { margin-top: 1.625rem; font: 400 .875rem/1 var(--mono); }
 .visit a { color: var(--gold-hi); }
@@ -347,6 +435,24 @@ html:not(.has-strands) .lane { background: linear-gradient(90deg, rgba(243, 213,
   .about__grid { grid-template-columns: minmax(0, 1fr); }
   .about__photo { position: relative; top: 0; grid-row: 1; width: min(20rem, 70%); }
   .bar__links > a:not(.pill) { display: none; }
+
+  /* The solution diagram does not shrink. Its six steps run down one gold line instead, each with its own parts. */
+  .flow__map { display: none; }
+  .flow__now { position: absolute; width: 1px; height: 1px; margin: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .flow__steps { grid-template-columns: minmax(0, 1fr); gap: 0; padding-top: 0; border-top: 0; }
+  .flow__step { position: relative; padding-bottom: 1.875rem; scroll-margin: 1.25rem 0; }
+  .flow__step:last-child { padding-bottom: 0; }
+  .flow__step:not(:last-child)::before, .flow__step.is-passing::after { content: ""; position: absolute; left: .53125rem; width: .5625rem; border-radius: .28125rem; pointer-events: none; }
+  .flow__step:not(:last-child)::before { top: .8125rem; bottom: -.8125rem; background: linear-gradient(var(--gold-hi), var(--gold-hi)) center / 2px 100% no-repeat, rgba(217, 180, 91, .16); }
+  .flow.is-quiet .flow__step:not(:last-child)::before { background: linear-gradient(var(--gold-deep), var(--gold-deep)) center / 2px 100% no-repeat; }
+  .flow.is-glow .flow__step:not(:last-child)::before { background: linear-gradient(#FFF6E8, #FFF6E8) center / 2px 100% no-repeat, rgba(243, 213, 138, .34); }
+  /* Between two steps the pulse drops down the line to the next number. */
+  .flow__step.is-passing::after { top: .8125rem; height: 3.5rem; background: linear-gradient(rgba(255, 246, 232, 0), #FFF6E8) center / 2px 100% no-repeat, linear-gradient(rgba(243, 213, 138, 0), rgba(243, 213, 138, .34)); animation: flow-drop .46s cubic-bezier(.45, 0, .55, 1) both; }
+  .flow__step button { position: relative; z-index: 1; }
+  .flow__step i { box-shadow: 0 0 0 2px var(--bg); }
+  .flow__step.is-on i, .flow.is-glow .flow__step i { box-shadow: 0 0 0 2px var(--bg), 0 0 0 .3125rem rgba(243, 213, 138, .22); }
+  .flow__step strong { font-size: 1.125rem; }
+  .flow__step button > span { font-size: .9375rem; line-height: 1.5; }
 }
 
 /* ---------- phone: its own layout ---------- */
