@@ -1,7 +1,7 @@
 // The strands of light that run through the whole page: twelve strands that start at the gold
 // connector under the home screen, twist into a rope down the left lane, leave one by one along
 // the strips under the project titles, come back in along the rows of the technology table and
-// end at the Send button. PearlyQ's strand opens into a fan of 214 fibres carrying 1,205 pulses.
+// end at the Send button. PearlyQ's strand opens into a fan of 225 fibres carrying 1,250 pulses.
 //
 // The canvas is fixed to the window, but everything is laid out in document pixels and drawn
 // shifted by the scroll position, so the strands stay glued to the text they belong to.

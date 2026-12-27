@@ -57,12 +57,10 @@ export const DEFS = TABLE.map(([id, layer, t, radius, rate, speed, cell], index)
 export const CORE_INDEX = DEFS.findIndex((d) => d.core);
 export const LEAD_INDEX = DEFS.findIndex((d) => d.id === 'pearlyq');
 
-// PearlyQ's fan: one fibre for each of its 214 API endpoints, one pulse for each of its 1,205
-// end-to-end tests. 135 fibres carry six pulses and 79 carry five; the fives are spread evenly
-// through the fan.
-export const FIBRES = 214;
-const FIVES = 79;
+// PearlyQ's fan: one fibre for each of its 225 API endpoints and one pulse for each of its 1,250
+// end-to-end tests (full run of 27 December 2026), spread evenly, so a fibre carries five or six.
+export const FIBRES = 225;
+export const PULSES = 1250;
 export const FIBRE_PULSES = Array.from({ length: FIBRES }, (_, k) => (
-  Math.floor(((k + 1) * FIVES) / FIBRES) > Math.floor((k * FIVES) / FIBRES) ? 5 : 6
+  Math.floor(((k + 1) * PULSES) / FIBRES) - Math.floor((k * PULSES) / FIBRES)
 ));
-export const PULSES = FIBRE_PULSES.reduce((sum, n) => sum + n, 0);

@@ -5,7 +5,7 @@
 // first pass draws every strand's depth into a height map, keeping the nearest strand at each
 // pixel, and the light pass dims a strand wherever the map shows something clearly in front.
 //
-// Fibres: the 214 fibres of PearlyQ's fan are one mesh placed entirely by its vertex shader, so
+// Fibres: the 225 fibres of PearlyQ's fan are one mesh placed entirely by its vertex shader, so
 // opening the fan, the pointer's pull and the pulses cost nothing on the script side.
 //
 // Nodes: the small glows at the fan's splitter and at the end of the rope.

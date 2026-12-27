@@ -47,9 +47,11 @@ export function initReveals({ still, burst }) {
       SplitText.create(title, {
         type: 'lines',
         mask: 'lines',
+        linesClass: 'title__line',
         autoSplit: true,
+        // The mask is taller than the line (.title__line-mask), so the line starts further down.
         onSplit: (split) => gsap.from(split.lines, {
-          yPercent: 108,
+          yPercent: 130,
           duration: 0.95,
           ease: 'power3.out',
           stagger: 0.09,
